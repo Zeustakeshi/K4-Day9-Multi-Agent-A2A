@@ -1,0 +1,23 @@
+{
+  "provider": "Groq",
+  "model_name": "llama-3.1-8b-instant",
+  "parameter_count": "8B",
+  "shared_across_agents": true,
+  "agents": [
+    "customer_agent",
+    "order_product_agent",
+    "payment_agent",
+    "delivery_agent",
+    "policy_agent",
+    "verifier_agent"
+  ],
+  "orchestrator": "coordinator (custom Python state machine, no external agent framework)",
+  "framework": "Custom Python pipeline (pandas for data layer, groq SDK for LLM calls)",
+  "runtime": {
+    "language": "Python",
+    "python_version": "3.12.9",
+    "os": "Windows 11"
+  },
+  "temperature": 0.0,
+  "notes": "All 6 agents call the same Groq-hosted 8B model via a single shared API key. Structured business-rule outputs (delivery variance, payment reconciliation, primary/secondary issue classification, root cause, refund, actions) are computed by deterministic Python functions in src/calculations.py and src/policy.py, applied uniformly to all 50 cases (no per-case hardcoding). The LLM call in each agent produces a natural-language rationale that is logged to trace.jsonl, demonstrating a real (non-mocked) LLM call per agent per case."
+}
