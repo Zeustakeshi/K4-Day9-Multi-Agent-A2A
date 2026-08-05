@@ -1,0 +1,52 @@
+{
+  "team_repo_name": "K4-Day9-Multi-Agent-A2A",
+  "submission_date": "2026-08-05",
+  "framework": "Python 3.11, openai (Python SDK trỏ base_url về OpenRouter, OpenAI-compatible endpoint)",
+  "runtime": "gọi model qua local OpenAI-compatible endpoint (http://localhost:20128/v1) cho toàn bộ 6 agent LLM",
+  "models": {
+    "shared_model": {
+      "name": "gpt-4o",
+      "provider": "Local (OpenAI-compatible endpoint)",
+      "temperature": 0.1,
+      "notes": "Model dùng chung cho toàn bộ 6 agent LLM trong pipeline (Order & Product, Customer, Payment, Delivery, Policy, Verifier). Mỗi agent có system prompt riêng biệt (agents/prompts/*.md), không có agent nào là code thuần — mọi lookup, đối chiếu, tính toán, và quyết định nghiệp vụ đều do LLM tự suy luận trong prompt. Code Python (coordinator.py, common/) chỉ đóng vai trò hạ tầng: đọc CSV, cắt lọc dữ liệu thô, gọi API, ghi file. Model name khai báo cứng làm mặc định trong common/llm_client.py (biến AGENT_MODEL_DEFAULT, có thể override qua env AGENT_MODEL)."
+    }
+  },
+  "agents": [
+    {
+      "name": "order_product_agent",
+      "type": "domain_worker",
+      "uses_llm": true,
+      "model": "gpt-4o"
+    },
+    {
+      "name": "customer_agent",
+      "type": "domain_worker",
+      "uses_llm": true,
+      "model": "gpt-4o"
+    },
+    {
+      "name": "payment_agent",
+      "type": "domain_worker",
+      "uses_llm": true,
+      "model": "gpt-4o"
+    },
+    {
+      "name": "delivery_agent",
+      "type": "domain_worker",
+      "uses_llm": true,
+      "model": "gpt-4o"
+    },
+    {
+      "name": "policy_agent",
+      "type": "decision_maker",
+      "uses_llm": true,
+      "model": "gpt-4o"
+    },
+    {
+      "name": "verifier_agent",
+      "type": "quality_gate",
+      "uses_llm": true,
+      "model": "gpt-4o"
+    }
+  ]
+}

@@ -1,0 +1,5204 @@
+{
+  "meta": {
+    "total_cases": 50,
+    "files_missing": [],
+    "claimed_order_id_not_found": [],
+    "order_status_distribution": {
+      "delivered": 36,
+      "canceled": 8,
+      "unavailable": 6
+    },
+    "policy_version_distribution": {
+      "EC_POLICY_V2": 50
+    },
+    "investigation_scope_anomalies": [],
+    "primary_issue_distribution": {
+      "unsupported_late_claim": 8,
+      "late_delivery_seller": 10,
+      "late_delivery_logistics": 10,
+      "canceled_order_paid": 8,
+      "valid_split_payment": 8,
+      "unavailable_order_paid": 6
+    },
+    "unmatched_cases": []
+  },
+  "cases": [
+    {
+      "case_id": "EC_001",
+      "order_id": "9b75cdaf2d85857ef023980e15d01546",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-06-14 07:34:05",
+      "order_approved_at": "2018-06-14 07:57:36",
+      "order_delivered_carrier_date": "2018-06-15 14:15:00",
+      "order_delivered_customer_date": "2018-06-19 01:28:42",
+      "order_estimated_delivery_date": "2018-06-26 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "0a4f9f421af66d2ea061fbb8883419f7",
+          "seller_id": "c70c1b0d8ca86052f45a432a38b73958",
+          "shipping_limit_date": "2018-06-18 07:57:36",
+          "price": "110.32",
+          "freight_value": "8.35"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "43b54d1fc56ff394092a3dff6be2d39f",
+          "seller_id": "c70c1b0d8ca86052f45a432a38b73958",
+          "shipping_limit_date": "2018-06-18 07:57:36",
+          "price": "110.32",
+          "freight_value": "8.35"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "c70c1b0d8ca86052f45a432a38b73958",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2018-06-18 07:57:36",
+            "2018-06-18 07:57:36"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "237.34"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 237.34,
+        "payment_total_brl": 237.34,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -166.52,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "c70c1b0d8ca86052f45a432a38b73958",
+            "shipping_limit_date": "2018-06-18 07:57:36",
+            "handoff_variance_hours": -65.71,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "unsupported_late_claim",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "bbf65e7823171a84e70a495dd6c34ceb",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "65bbd0719855fe808bb19f62dfa9f42c",
+            "order_purchase_timestamp": "2017-08-19 18:48:58"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "0a4f9f421af66d2ea061fbb8883419f7",
+            "category_pt": "beleza_saude",
+            "category_en": "health_beauty",
+            "found_in_products": true
+          },
+          {
+            "product_id": "43b54d1fc56ff394092a3dff6be2d39f",
+            "category_pt": "beleza_saude",
+            "category_en": "health_beauty",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_002",
+      "order_id": "eb09635680fadffb33358e40b05c9029",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-03-10 19:52:26",
+      "order_approved_at": "2018-03-10 20:47:32",
+      "order_delivered_carrier_date": "2018-03-15 21:33:51",
+      "order_delivered_customer_date": "2018-03-31 15:23:33",
+      "order_estimated_delivery_date": "2018-03-28 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "f114a4c35d2bb55ae4ad3c35975fc5e5",
+          "seller_id": "c3867b4666c7d76867627c2f7fb22e21",
+          "shipping_limit_date": "2018-03-15 20:31:15",
+          "price": "194.00",
+          "freight_value": "18.27"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "c3867b4666c7d76867627c2f7fb22e21",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-03-15 20:31:15"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "10",
+          "payment_value": "112.27"
+        },
+        {
+          "payment_sequential": "2",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "100.00"
+        }
+      ],
+      "computed": {
+        "item_count": 1,
+        "payment_count": 2,
+        "expected_total_brl": 212.27,
+        "payment_total_brl": 212.27,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 87.39,
+        "delivered_late": true,
+        "any_seller_late": true,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "c3867b4666c7d76867627c2f7fb22e21",
+            "shipping_limit_date": "2018-03-15 20:31:15",
+            "handoff_variance_hours": 1.04,
+            "late_handoff": true
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_seller",
+      "secondary_issues": {
+        "multi_item_order": false,
+        "multi_seller_order": false,
+        "split_payment": true,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "ef3b6ab8a1704ead096adbcdee78284b",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "d4b3b00396bf3d72f49b2e06219f385e",
+            "order_purchase_timestamp": "2017-12-05 09:51:41"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "f114a4c35d2bb55ae4ad3c35975fc5e5",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_003",
+      "order_id": "6c1798a95735e69db81fe92f8c40bdb4",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-08-20 20:58:18",
+      "order_approved_at": "2017-08-20 21:15:09",
+      "order_delivered_carrier_date": "2017-08-21 21:00:04",
+      "order_delivered_customer_date": "2017-09-23 18:30:03",
+      "order_estimated_delivery_date": "2017-09-15 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "f646af315b0f3a597f69213537ca2199",
+          "seller_id": "3df020b72d3d44b3af9d110fa3940b65",
+          "shipping_limit_date": "2017-08-24 21:15:09",
+          "price": "49.90",
+          "freight_value": "16.11"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "f646af315b0f3a597f69213537ca2199",
+          "seller_id": "3df020b72d3d44b3af9d110fa3940b65",
+          "shipping_limit_date": "2017-08-24 21:15:09",
+          "price": "49.90",
+          "freight_value": "16.11"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "3df020b72d3d44b3af9d110fa3940b65",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2017-08-24 21:15:09",
+            "2017-08-24 21:15:09"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "132.02"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 132.02,
+        "payment_total_brl": 132.02,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 210.5,
+        "delivered_late": true,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "3df020b72d3d44b3af9d110fa3940b65",
+            "shipping_limit_date": "2017-08-24 21:15:09",
+            "handoff_variance_hours": -72.25,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_logistics",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "02168ea18740a0fdaaa15f11bebba5db",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "9cf677fc6e42f8256b310109fe5f2333",
+            "order_purchase_timestamp": "2017-10-09 22:05:59"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "f646af315b0f3a597f69213537ca2199",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          },
+          {
+            "product_id": "f646af315b0f3a597f69213537ca2199",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_004",
+      "order_id": "5d9c5817e278892b7498d90bfa28ade8",
+      "order_found": true,
+      "order_status": "canceled",
+      "order_purchase_timestamp": "2018-04-26 08:13:54",
+      "order_approved_at": "2018-04-26 08:32:52",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2018-05-10 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "f6dc856631040b5a7843b14a94b09b96",
+          "seller_id": "340636a908b13bbe0f4fb63fbe1d0c03",
+          "shipping_limit_date": "2018-05-03 08:31:17",
+          "price": "110.90",
+          "freight_value": "34.18"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "f6dc856631040b5a7843b14a94b09b96",
+          "seller_id": "340636a908b13bbe0f4fb63fbe1d0c03",
+          "shipping_limit_date": "2018-05-03 08:31:17",
+          "price": "110.90",
+          "freight_value": "34.18"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "340636a908b13bbe0f4fb63fbe1d0c03",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2018-05-03 08:31:17",
+            "2018-05-03 08:31:17"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "2",
+          "payment_value": "290.16"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 290.16,
+        "payment_total_brl": 290.16,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "340636a908b13bbe0f4fb63fbe1d0c03",
+            "shipping_limit_date": "2018-05-03 08:31:17",
+            "handoff_variance_hours": null,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "canceled_order_paid",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "f6dc856631040b5a7843b14a94b09b96",
+            "category_pt": "pet_shop",
+            "category_en": "pet_shop",
+            "found_in_products": true
+          },
+          {
+            "product_id": "f6dc856631040b5a7843b14a94b09b96",
+            "category_pt": "pet_shop",
+            "category_en": "pet_shop",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_005",
+      "order_id": "3a20bcc250e5404ca717dfa90e8a9c05",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-11-20 13:26:25",
+      "order_approved_at": "2017-11-20 13:37:25",
+      "order_delivered_carrier_date": "2017-11-22 00:52:52",
+      "order_delivered_customer_date": "2017-12-11 22:24:54",
+      "order_estimated_delivery_date": "2017-12-07 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "5b2b72f58d212a6e4733884ef0ece564",
+          "seller_id": "dc4a0fc896dc34b0d5bfec8438291c80",
+          "shipping_limit_date": "2017-11-24 13:37:25",
+          "price": "233.35",
+          "freight_value": "16.37"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "c686d4fd1e845efd1b98db8220f0af3b",
+          "seller_id": "8160255418d5aaa7dbdc9f4c64ebda44",
+          "shipping_limit_date": "2017-11-24 13:37:25",
+          "price": "198.90",
+          "freight_value": "16.38"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "8160255418d5aaa7dbdc9f4c64ebda44",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2017-11-24 13:37:25"
+          ]
+        },
+        {
+          "seller_id": "dc4a0fc896dc34b0d5bfec8438291c80",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2017-11-24 13:37:25"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "3",
+          "payment_value": "465.00"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 465.0,
+        "payment_total_brl": 465.0,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 118.42,
+        "delivered_late": true,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_005",
+            "order_id": "3a20bcc250e5404ca717dfa90e8a9c05",
+            "seller_id": "8160255418d5aaa7dbdc9f4c64ebda44",
+            "shipping_limit_date": "2017-11-24 13:37:25",
+            "carrier_handoff_date": "2017-11-22 00:52:52",
+            "handoff_variance_hours": -60.74,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_005",
+            "order_id": "3a20bcc250e5404ca717dfa90e8a9c05",
+            "seller_id": "dc4a0fc896dc34b0d5bfec8438291c80",
+            "shipping_limit_date": "2017-11-24 13:37:25",
+            "carrier_handoff_date": "2017-11-22 00:52:52",
+            "handoff_variance_hours": -60.74,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_logistics",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "5b2b72f58d212a6e4733884ef0ece564",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          },
+          {
+            "product_id": "c686d4fd1e845efd1b98db8220f0af3b",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_006",
+      "order_id": "0e4a4de1d15b6df8d4335fb2db61667a",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-02-22 15:33:48",
+      "order_approved_at": "2018-02-22 15:50:31",
+      "order_delivered_carrier_date": "2018-03-08 19:58:30",
+      "order_delivered_customer_date": "2018-03-21 21:28:39",
+      "order_estimated_delivery_date": "2018-03-16 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "ad4b5def91ac7c575dbdf65b5be311f4",
+          "seller_id": "897060da8b9a21f655304d50fd935913",
+          "shipping_limit_date": "2018-02-28 15:50:31",
+          "price": "23.48",
+          "freight_value": "15.10"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "ad4b5def91ac7c575dbdf65b5be311f4",
+          "seller_id": "897060da8b9a21f655304d50fd935913",
+          "shipping_limit_date": "2018-02-28 15:50:31",
+          "price": "23.48",
+          "freight_value": "15.10"
+        },
+        {
+          "order_item_id": "3",
+          "product_id": "ad4b5def91ac7c575dbdf65b5be311f4",
+          "seller_id": "897060da8b9a21f655304d50fd935913",
+          "shipping_limit_date": "2018-02-28 15:50:31",
+          "price": "23.48",
+          "freight_value": "15.10"
+        },
+        {
+          "order_item_id": "4",
+          "product_id": "ad4b5def91ac7c575dbdf65b5be311f4",
+          "seller_id": "897060da8b9a21f655304d50fd935913",
+          "shipping_limit_date": "2018-02-28 15:50:31",
+          "price": "23.48",
+          "freight_value": "15.10"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "897060da8b9a21f655304d50fd935913",
+          "item_count": 4,
+          "shipping_limit_dates": [
+            "2018-02-28 15:50:31",
+            "2018-02-28 15:50:31",
+            "2018-02-28 15:50:31",
+            "2018-02-28 15:50:31"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "2",
+          "payment_value": "154.32"
+        }
+      ],
+      "computed": {
+        "item_count": 4,
+        "payment_count": 1,
+        "expected_total_brl": 154.32,
+        "payment_total_brl": 154.32,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 141.48,
+        "delivered_late": true,
+        "any_seller_late": true,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "897060da8b9a21f655304d50fd935913",
+            "shipping_limit_date": "2018-02-28 15:50:31",
+            "handoff_variance_hours": 196.13,
+            "late_handoff": true
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_seller",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "85189d642c11e7090cb2f72fed68ea42",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "af7de7cc75eb2f7d0eff2e383eccf083",
+            "order_purchase_timestamp": "2018-02-28 12:41:29"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "ad4b5def91ac7c575dbdf65b5be311f4",
+            "category_pt": "informatica_acessorios",
+            "category_en": "computers_accessories",
+            "found_in_products": true
+          },
+          {
+            "product_id": "ad4b5def91ac7c575dbdf65b5be311f4",
+            "category_pt": "informatica_acessorios",
+            "category_en": "computers_accessories",
+            "found_in_products": true
+          },
+          {
+            "product_id": "ad4b5def91ac7c575dbdf65b5be311f4",
+            "category_pt": "informatica_acessorios",
+            "category_en": "computers_accessories",
+            "found_in_products": true
+          },
+          {
+            "product_id": "ad4b5def91ac7c575dbdf65b5be311f4",
+            "category_pt": "informatica_acessorios",
+            "category_en": "computers_accessories",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_007",
+      "order_id": "cf788ee4258fde5130bb5651bda63918",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-03-02 16:18:31",
+      "order_approved_at": "2018-03-02 16:32:00",
+      "order_delivered_carrier_date": "2018-03-06 01:33:12",
+      "order_delivered_customer_date": "2018-03-26 22:25:02",
+      "order_estimated_delivery_date": "2018-03-23 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "a4fa3b8fa5953b0bd18bf4e0b4de499d",
+          "seller_id": "da8622b14eb17ae2831f4ac5b9dab84a",
+          "shipping_limit_date": "2018-03-08 16:31:39",
+          "price": "109.90",
+          "freight_value": "24.07"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "a0b7d5a992ccda646f2d34e418fff5a0",
+          "seller_id": "95f83f51203c626648c875dd41874c7f",
+          "shipping_limit_date": "2018-03-08 16:31:39",
+          "price": "69.90",
+          "freight_value": "20.06"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "95f83f51203c626648c875dd41874c7f",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-03-08 16:31:39"
+          ]
+        },
+        {
+          "seller_id": "da8622b14eb17ae2831f4ac5b9dab84a",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-03-08 16:31:39"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "10",
+          "payment_value": "223.93"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 223.93,
+        "payment_total_brl": 223.93,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 94.42,
+        "delivered_late": true,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_007",
+            "order_id": "cf788ee4258fde5130bb5651bda63918",
+            "seller_id": "95f83f51203c626648c875dd41874c7f",
+            "shipping_limit_date": "2018-03-08 16:31:39",
+            "carrier_handoff_date": "2018-03-06 01:33:12",
+            "handoff_variance_hours": -62.97,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_007",
+            "order_id": "cf788ee4258fde5130bb5651bda63918",
+            "seller_id": "da8622b14eb17ae2831f4ac5b9dab84a",
+            "shipping_limit_date": "2018-03-08 16:31:39",
+            "carrier_handoff_date": "2018-03-06 01:33:12",
+            "handoff_variance_hours": -62.97,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_logistics",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": true
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "a4fa3b8fa5953b0bd18bf4e0b4de499d",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          },
+          {
+            "product_id": "a0b7d5a992ccda646f2d34e418fff5a0",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_008",
+      "order_id": "23c312ca9f0242a48a95e5643bee2645",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-05-04 14:21:11",
+      "order_approved_at": "2018-05-04 14:30:41",
+      "order_delivered_carrier_date": "2018-05-07 14:31:00",
+      "order_delivered_customer_date": "2018-05-21 22:16:02",
+      "order_estimated_delivery_date": "2018-05-25 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "6ab41d7f15e7af9d6c7cd912055acc1a",
+          "seller_id": "6b3bd31ad8fcda4b2635ec9f3ff2ecdf",
+          "shipping_limit_date": "2018-05-10 14:30:36",
+          "price": "105.90",
+          "freight_value": "33.67"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "c1c1d3afbe6a5ab7a534f7ea20e09b8e",
+          "seller_id": "c32fc744b9160ac853450488e3cfea93",
+          "shipping_limit_date": "2018-05-10 14:30:36",
+          "price": "29.90",
+          "freight_value": "1.26"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "6b3bd31ad8fcda4b2635ec9f3ff2ecdf",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-05-10 14:30:36"
+          ]
+        },
+        {
+          "seller_id": "c32fc744b9160ac853450488e3cfea93",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-05-10 14:30:36"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "2",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "150.00"
+        },
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "20.73"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 2,
+        "expected_total_brl": 170.73,
+        "payment_total_brl": 170.73,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -73.73,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_008",
+            "order_id": "23c312ca9f0242a48a95e5643bee2645",
+            "seller_id": "6b3bd31ad8fcda4b2635ec9f3ff2ecdf",
+            "shipping_limit_date": "2018-05-10 14:30:36",
+            "carrier_handoff_date": "2018-05-07 14:31:00",
+            "handoff_variance_hours": -71.99,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_008",
+            "order_id": "23c312ca9f0242a48a95e5643bee2645",
+            "seller_id": "c32fc744b9160ac853450488e3cfea93",
+            "shipping_limit_date": "2018-05-10 14:30:36",
+            "carrier_handoff_date": "2018-05-07 14:31:00",
+            "handoff_variance_hours": -71.99,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "valid_split_payment",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": true,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "6ab41d7f15e7af9d6c7cd912055acc1a",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          },
+          {
+            "product_id": "c1c1d3afbe6a5ab7a534f7ea20e09b8e",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_009",
+      "order_id": "6683aa4f73f7869ec65ebeeef53f700b",
+      "order_found": true,
+      "order_status": "canceled",
+      "order_purchase_timestamp": "2017-04-26 22:38:50",
+      "order_approved_at": "2017-04-27 01:15:17",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2017-05-29 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "c3a52053718435a35e070b991ff546ec",
+          "seller_id": "4e8dacf3d38f281ae26c3e0321d92d88",
+          "shipping_limit_date": "2017-05-09 01:15:17",
+          "price": "17.90",
+          "freight_value": "10.96"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "c3a52053718435a35e070b991ff546ec",
+          "seller_id": "4e8dacf3d38f281ae26c3e0321d92d88",
+          "shipping_limit_date": "2017-05-09 01:15:17",
+          "price": "17.90",
+          "freight_value": "10.96"
+        },
+        {
+          "order_item_id": "3",
+          "product_id": "c3a52053718435a35e070b991ff546ec",
+          "seller_id": "4e8dacf3d38f281ae26c3e0321d92d88",
+          "shipping_limit_date": "2017-05-09 01:15:17",
+          "price": "17.90",
+          "freight_value": "10.96"
+        },
+        {
+          "order_item_id": "4",
+          "product_id": "c3a52053718435a35e070b991ff546ec",
+          "seller_id": "4e8dacf3d38f281ae26c3e0321d92d88",
+          "shipping_limit_date": "2017-05-09 01:15:17",
+          "price": "17.90",
+          "freight_value": "10.96"
+        },
+        {
+          "order_item_id": "5",
+          "product_id": "c3a52053718435a35e070b991ff546ec",
+          "seller_id": "4e8dacf3d38f281ae26c3e0321d92d88",
+          "shipping_limit_date": "2017-05-09 01:15:17",
+          "price": "17.90",
+          "freight_value": "10.96"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "4e8dacf3d38f281ae26c3e0321d92d88",
+          "item_count": 5,
+          "shipping_limit_dates": [
+            "2017-05-09 01:15:17",
+            "2017-05-09 01:15:17",
+            "2017-05-09 01:15:17",
+            "2017-05-09 01:15:17",
+            "2017-05-09 01:15:17"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "2",
+          "payment_value": "144.30"
+        }
+      ],
+      "computed": {
+        "item_count": 5,
+        "payment_count": 1,
+        "expected_total_brl": 144.3,
+        "payment_total_brl": 144.3,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "4e8dacf3d38f281ae26c3e0321d92d88",
+            "shipping_limit_date": "2017-05-09 01:15:17",
+            "handoff_variance_hours": null,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "canceled_order_paid",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "c3a52053718435a35e070b991ff546ec",
+            "category_pt": "utilidades_domesticas",
+            "category_en": "housewares",
+            "found_in_products": true
+          },
+          {
+            "product_id": "c3a52053718435a35e070b991ff546ec",
+            "category_pt": "utilidades_domesticas",
+            "category_en": "housewares",
+            "found_in_products": true
+          },
+          {
+            "product_id": "c3a52053718435a35e070b991ff546ec",
+            "category_pt": "utilidades_domesticas",
+            "category_en": "housewares",
+            "found_in_products": true
+          },
+          {
+            "product_id": "c3a52053718435a35e070b991ff546ec",
+            "category_pt": "utilidades_domesticas",
+            "category_en": "housewares",
+            "found_in_products": true
+          },
+          {
+            "product_id": "c3a52053718435a35e070b991ff546ec",
+            "category_pt": "utilidades_domesticas",
+            "category_en": "housewares",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_010",
+      "order_id": "919baca007d9525b6668c18f79a33197",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-08-21 12:26:53",
+      "order_approved_at": "2018-08-21 12:50:22",
+      "order_delivered_carrier_date": "2018-08-23 17:10:00",
+      "order_delivered_customer_date": "2018-08-30 12:03:15",
+      "order_estimated_delivery_date": "2018-09-24 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "81fa3a54b696e8510a2f5cd69b29337d",
+          "seller_id": "c60b801f2d52c7f7f91de00870882a75",
+          "shipping_limit_date": "2018-09-06 12:50:22",
+          "price": "200.00",
+          "freight_value": "27.83"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "e0d64dcfaa3b6db5c54ca298ae101d05",
+          "seller_id": "7d13fca15225358621be4086e1eb0964",
+          "shipping_limit_date": "2018-08-29 12:50:22",
+          "price": "146.01",
+          "freight_value": "7.79"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "7d13fca15225358621be4086e1eb0964",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-08-29 12:50:22"
+          ]
+        },
+        {
+          "seller_id": "c60b801f2d52c7f7f91de00870882a75",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-09-06 12:50:22"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "2",
+          "payment_type": "credit_card",
+          "payment_installments": "8",
+          "payment_value": "163.82"
+        },
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "8",
+          "payment_value": "217.81"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 2,
+        "expected_total_brl": 381.63,
+        "payment_total_brl": 381.63,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -587.95,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_010",
+            "order_id": "919baca007d9525b6668c18f79a33197",
+            "seller_id": "7d13fca15225358621be4086e1eb0964",
+            "shipping_limit_date": "2018-08-29 12:50:22",
+            "carrier_handoff_date": "2018-08-23 17:10:00",
+            "handoff_variance_hours": -139.67,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_010",
+            "order_id": "919baca007d9525b6668c18f79a33197",
+            "seller_id": "c60b801f2d52c7f7f91de00870882a75",
+            "shipping_limit_date": "2018-09-06 12:50:22",
+            "carrier_handoff_date": "2018-08-23 17:10:00",
+            "handoff_variance_hours": -331.67,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "valid_split_payment",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": true,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "81fa3a54b696e8510a2f5cd69b29337d",
+            "category_pt": "relogios_presentes",
+            "category_en": "watches_gifts",
+            "found_in_products": true
+          },
+          {
+            "product_id": "e0d64dcfaa3b6db5c54ca298ae101d05",
+            "category_pt": "relogios_presentes",
+            "category_en": "watches_gifts",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_011",
+      "order_id": "113e41a438f06ffae6d1857e01d60c45",
+      "order_found": true,
+      "order_status": "canceled",
+      "order_purchase_timestamp": "2017-08-10 09:31:59",
+      "order_approved_at": "2017-08-11 04:25:38",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2017-08-24 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "59c6d60f81179f563785a48de25532b9",
+          "seller_id": "bcf5566870987da7bc811fbc8c5b9fd9",
+          "shipping_limit_date": "2017-08-18 04:25:38",
+          "price": "24.00",
+          "freight_value": "7.78"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "59c6d60f81179f563785a48de25532b9",
+          "seller_id": "bcf5566870987da7bc811fbc8c5b9fd9",
+          "shipping_limit_date": "2017-08-18 04:25:38",
+          "price": "24.00",
+          "freight_value": "7.78"
+        },
+        {
+          "order_item_id": "3",
+          "product_id": "59c6d60f81179f563785a48de25532b9",
+          "seller_id": "bcf5566870987da7bc811fbc8c5b9fd9",
+          "shipping_limit_date": "2017-08-18 04:25:38",
+          "price": "24.00",
+          "freight_value": "7.78"
+        },
+        {
+          "order_item_id": "4",
+          "product_id": "59c6d60f81179f563785a48de25532b9",
+          "seller_id": "bcf5566870987da7bc811fbc8c5b9fd9",
+          "shipping_limit_date": "2017-08-18 04:25:38",
+          "price": "24.00",
+          "freight_value": "7.78"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "bcf5566870987da7bc811fbc8c5b9fd9",
+          "item_count": 4,
+          "shipping_limit_dates": [
+            "2017-08-18 04:25:38",
+            "2017-08-18 04:25:38",
+            "2017-08-18 04:25:38",
+            "2017-08-18 04:25:38"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "boleto",
+          "payment_installments": "1",
+          "payment_value": "127.12"
+        }
+      ],
+      "computed": {
+        "item_count": 4,
+        "payment_count": 1,
+        "expected_total_brl": 127.12,
+        "payment_total_brl": 127.12,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "bcf5566870987da7bc811fbc8c5b9fd9",
+            "shipping_limit_date": "2017-08-18 04:25:38",
+            "handoff_variance_hours": null,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "canceled_order_paid",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "59c6d60f81179f563785a48de25532b9",
+            "category_pt": "instrumentos_musicais",
+            "category_en": "musical_instruments",
+            "found_in_products": true
+          },
+          {
+            "product_id": "59c6d60f81179f563785a48de25532b9",
+            "category_pt": "instrumentos_musicais",
+            "category_en": "musical_instruments",
+            "found_in_products": true
+          },
+          {
+            "product_id": "59c6d60f81179f563785a48de25532b9",
+            "category_pt": "instrumentos_musicais",
+            "category_en": "musical_instruments",
+            "found_in_products": true
+          },
+          {
+            "product_id": "59c6d60f81179f563785a48de25532b9",
+            "category_pt": "instrumentos_musicais",
+            "category_en": "musical_instruments",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_012",
+      "order_id": "73628c6d02ed8f6134d9752cd7b83c2a",
+      "order_found": true,
+      "order_status": "unavailable",
+      "order_purchase_timestamp": "2018-02-14 11:05:31",
+      "order_approved_at": "2018-02-14 11:15:25",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2018-03-13 00:00:00",
+      "item_breakdown": [],
+      "seller_breakdown": [],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "2",
+          "payment_value": "226.23"
+        }
+      ],
+      "computed": {
+        "item_count": 0,
+        "payment_count": 1,
+        "expected_total_brl": null,
+        "payment_total_brl": 226.23,
+        "difference_brl": null,
+        "reconciled": null,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": []
+      },
+      "primary_issue": "unavailable_order_paid",
+      "secondary_issues": {
+        "multi_item_order": false,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "0a5fab743da859b3f10a409bbb132a5a",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "dee008fbad3f3868874dd10ab5977b88",
+            "order_purchase_timestamp": "2017-03-06 20:16:46"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": []
+      }
+    },
+    {
+      "case_id": "EC_013",
+      "order_id": "97e8d3eb8f48e3610beed991e5f32296",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-11-15 17:34:37",
+      "order_approved_at": "2017-11-15 17:55:28",
+      "order_delivered_carrier_date": "2017-11-21 20:16:07",
+      "order_delivered_customer_date": "2017-12-11 19:17:19",
+      "order_estimated_delivery_date": "2017-12-07 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "01bc2a3c12d6e588aecb54ffad194c13",
+          "seller_id": "4d6d651bd7684af3fffabd5f08d12e5a",
+          "shipping_limit_date": "2017-11-21 17:55:28",
+          "price": "119.80",
+          "freight_value": "24.07"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "ce066f4a83649651549d717c9b566816",
+          "seller_id": "4d6d651bd7684af3fffabd5f08d12e5a",
+          "shipping_limit_date": "2017-11-21 17:55:28",
+          "price": "69.90",
+          "freight_value": "24.07"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "4d6d651bd7684af3fffabd5f08d12e5a",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2017-11-21 17:55:28",
+            "2017-11-21 17:55:28"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "4",
+          "payment_value": "205.44"
+        },
+        {
+          "payment_sequential": "2",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "32.40"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 2,
+        "expected_total_brl": 237.84,
+        "payment_total_brl": 237.84,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 115.29,
+        "delivered_late": true,
+        "any_seller_late": true,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "4d6d651bd7684af3fffabd5f08d12e5a",
+            "shipping_limit_date": "2017-11-21 17:55:28",
+            "handoff_variance_hours": 2.34,
+            "late_handoff": true
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_seller",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": true,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "01bc2a3c12d6e588aecb54ffad194c13",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          },
+          {
+            "product_id": "ce066f4a83649651549d717c9b566816",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_014",
+      "order_id": "f938fa004452c776198a593e5fb9056d",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-02-18 20:14:06",
+      "order_approved_at": "2018-02-18 21:26:46",
+      "order_delivered_carrier_date": "2018-02-21 18:48:47",
+      "order_delivered_customer_date": "2018-03-31 11:58:26",
+      "order_estimated_delivery_date": "2018-03-16 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "727a46f0b58a9ef165af9f7ebcfebfa9",
+          "seller_id": "e9779976487b77c6d4ac45f75ec7afe9",
+          "shipping_limit_date": "2018-02-22 21:26:46",
+          "price": "19.49",
+          "freight_value": "16.79"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "727a46f0b58a9ef165af9f7ebcfebfa9",
+          "seller_id": "e9779976487b77c6d4ac45f75ec7afe9",
+          "shipping_limit_date": "2018-02-22 21:26:46",
+          "price": "19.49",
+          "freight_value": "16.79"
+        },
+        {
+          "order_item_id": "3",
+          "product_id": "727a46f0b58a9ef165af9f7ebcfebfa9",
+          "seller_id": "e9779976487b77c6d4ac45f75ec7afe9",
+          "shipping_limit_date": "2018-02-22 21:26:46",
+          "price": "19.49",
+          "freight_value": "16.79"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "e9779976487b77c6d4ac45f75ec7afe9",
+          "item_count": 3,
+          "shipping_limit_dates": [
+            "2018-02-22 21:26:46",
+            "2018-02-22 21:26:46",
+            "2018-02-22 21:26:46"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "108.84"
+        }
+      ],
+      "computed": {
+        "item_count": 3,
+        "payment_count": 1,
+        "expected_total_brl": 108.84,
+        "payment_total_brl": 108.84,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 371.97,
+        "delivered_late": true,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "e9779976487b77c6d4ac45f75ec7afe9",
+            "shipping_limit_date": "2018-02-22 21:26:46",
+            "handoff_variance_hours": -26.63,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_logistics",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "b08b68bac767c3269e827f822d308182",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "c53b15af645d91a057ddba9d0e1f21c7",
+            "order_purchase_timestamp": "2018-02-18 20:42:53"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "727a46f0b58a9ef165af9f7ebcfebfa9",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          },
+          {
+            "product_id": "727a46f0b58a9ef165af9f7ebcfebfa9",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          },
+          {
+            "product_id": "727a46f0b58a9ef165af9f7ebcfebfa9",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_015",
+      "order_id": "ccec592b58e122dc2bfc2305152d9603",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-08-24 16:35:15",
+      "order_approved_at": "2018-08-25 16:30:17",
+      "order_delivered_carrier_date": "2018-08-27 15:22:00",
+      "order_delivered_customer_date": "2018-08-29 18:32:32",
+      "order_estimated_delivery_date": "2018-09-14 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "9c6d5d4aaea6884ee19112567691a1da",
+          "seller_id": "845e8036c3f7bf62099352f5ed910240",
+          "shipping_limit_date": "2018-08-30 16:30:17",
+          "price": "85.90",
+          "freight_value": "18.34"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "11a10f5773a7da9fb352dfe9e119803b",
+          "seller_id": "8a432f4e5b471f8da497d7dc517666e2",
+          "shipping_limit_date": "2018-08-28 16:30:17",
+          "price": "89.00",
+          "freight_value": "18.34"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "845e8036c3f7bf62099352f5ed910240",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-08-30 16:30:17"
+          ]
+        },
+        {
+          "seller_id": "8a432f4e5b471f8da497d7dc517666e2",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-08-28 16:30:17"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "4",
+          "payment_value": "81.01"
+        },
+        {
+          "payment_sequential": "4",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "7.72"
+        },
+        {
+          "payment_sequential": "3",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "40.95"
+        },
+        {
+          "payment_sequential": "2",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "81.90"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 4,
+        "expected_total_brl": 211.58,
+        "payment_total_brl": 211.58,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -365.46,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_015",
+            "order_id": "ccec592b58e122dc2bfc2305152d9603",
+            "seller_id": "845e8036c3f7bf62099352f5ed910240",
+            "shipping_limit_date": "2018-08-30 16:30:17",
+            "carrier_handoff_date": "2018-08-27 15:22:00",
+            "handoff_variance_hours": -73.14,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_015",
+            "order_id": "ccec592b58e122dc2bfc2305152d9603",
+            "seller_id": "8a432f4e5b471f8da497d7dc517666e2",
+            "shipping_limit_date": "2018-08-28 16:30:17",
+            "carrier_handoff_date": "2018-08-27 15:22:00",
+            "handoff_variance_hours": -25.14,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "valid_split_payment",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": true,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "9c6d5d4aaea6884ee19112567691a1da",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          },
+          {
+            "product_id": "11a10f5773a7da9fb352dfe9e119803b",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_016",
+      "order_id": "9c9353e8fd52f68f8442e580b5f2bba6",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-02-27 21:30:27",
+      "order_approved_at": "2018-02-27 21:49:00",
+      "order_delivered_carrier_date": "2018-03-05 17:36:49",
+      "order_delivered_customer_date": "2018-03-23 19:38:52",
+      "order_estimated_delivery_date": "2018-03-21 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "6d1d611877ca6fe8901e27ea00df988b",
+          "seller_id": "de23c3b98a88888289c6f5cc1209054a",
+          "shipping_limit_date": "2018-03-05 21:48:30",
+          "price": "129.00",
+          "freight_value": "18.15"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "de23c3b98a88888289c6f5cc1209054a",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-03-05 21:48:30"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "3",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "57.92"
+        },
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "10.47"
+        },
+        {
+          "payment_sequential": "2",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "78.76"
+        }
+      ],
+      "computed": {
+        "item_count": 1,
+        "payment_count": 3,
+        "expected_total_brl": 147.15,
+        "payment_total_brl": 147.15,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 67.65,
+        "delivered_late": true,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "de23c3b98a88888289c6f5cc1209054a",
+            "shipping_limit_date": "2018-03-05 21:48:30",
+            "handoff_variance_hours": -4.19,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_logistics",
+      "secondary_issues": {
+        "multi_item_order": false,
+        "multi_seller_order": false,
+        "split_payment": true,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "7b08fc11e1aacd85ef2845c12a9ddb81",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "4c8eac76de32572cebc64aca0f263e2a",
+            "order_purchase_timestamp": "2018-02-27 21:30:28"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "6d1d611877ca6fe8901e27ea00df988b",
+            "category_pt": "brinquedos",
+            "category_en": "toys",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_017",
+      "order_id": "3c5939ce763419f5942f27acffd072e6",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-02-22 09:54:40",
+      "order_approved_at": "2018-02-24 02:50:39",
+      "order_delivered_carrier_date": "2018-02-26 21:39:30",
+      "order_delivered_customer_date": "2018-04-11 19:56:32",
+      "order_estimated_delivery_date": "2018-03-20 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "4439198baadf8e8dcb009f990091179e",
+          "seller_id": "8fec2e460530482132c436cfb5439925",
+          "shipping_limit_date": "2018-03-02 02:50:39",
+          "price": "59.56",
+          "freight_value": "16.18"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "4439198baadf8e8dcb009f990091179e",
+          "seller_id": "8fec2e460530482132c436cfb5439925",
+          "shipping_limit_date": "2018-03-02 02:50:39",
+          "price": "59.56",
+          "freight_value": "16.18"
+        },
+        {
+          "order_item_id": "3",
+          "product_id": "4439198baadf8e8dcb009f990091179e",
+          "seller_id": "8fec2e460530482132c436cfb5439925",
+          "shipping_limit_date": "2018-03-02 02:50:39",
+          "price": "59.56",
+          "freight_value": "16.18"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "8fec2e460530482132c436cfb5439925",
+          "item_count": 3,
+          "shipping_limit_dates": [
+            "2018-03-02 02:50:39",
+            "2018-03-02 02:50:39",
+            "2018-03-02 02:50:39"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "boleto",
+          "payment_installments": "1",
+          "payment_value": "227.22"
+        }
+      ],
+      "computed": {
+        "item_count": 3,
+        "payment_count": 1,
+        "expected_total_brl": 227.22,
+        "payment_total_brl": 227.22,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 547.94,
+        "delivered_late": true,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "8fec2e460530482132c436cfb5439925",
+            "shipping_limit_date": "2018-03-02 02:50:39",
+            "handoff_variance_hours": -77.19,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_logistics",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "3d50a44231c2a153219cef76ee3e445d",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "fdaf98feac227eb978d8f33f36e0231d",
+            "order_purchase_timestamp": "2017-04-19 10:20:51"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "4439198baadf8e8dcb009f990091179e",
+            "category_pt": "brinquedos",
+            "category_en": "toys",
+            "found_in_products": true
+          },
+          {
+            "product_id": "4439198baadf8e8dcb009f990091179e",
+            "category_pt": "brinquedos",
+            "category_en": "toys",
+            "found_in_products": true
+          },
+          {
+            "product_id": "4439198baadf8e8dcb009f990091179e",
+            "category_pt": "brinquedos",
+            "category_en": "toys",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_018",
+      "order_id": "f396e1280028fa9c8c83111abee5f2e9",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-07-13 20:58:24",
+      "order_approved_at": "2018-07-17 04:31:53",
+      "order_delivered_carrier_date": "2018-07-18 12:06:00",
+      "order_delivered_customer_date": "2018-07-23 15:51:06",
+      "order_estimated_delivery_date": "2018-08-07 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "6cdd53843498f92890544667809f1595",
+          "seller_id": "ccc4bbb5f32a6ab2b7066a4130f114e3",
+          "shipping_limit_date": "2018-07-19 04:31:53",
+          "price": "364.00",
+          "freight_value": "36.90"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "9b1954fdd0f9b4ef4ee2d267ac9de4bd",
+          "seller_id": "f7ba60f8c3f99e7ee4042fdef03b70c4",
+          "shipping_limit_date": "2018-07-20 04:31:53",
+          "price": "53.00",
+          "freight_value": "1.48"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "ccc4bbb5f32a6ab2b7066a4130f114e3",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-07-19 04:31:53"
+          ]
+        },
+        {
+          "seller_id": "f7ba60f8c3f99e7ee4042fdef03b70c4",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-07-20 04:31:53"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "boleto",
+          "payment_installments": "1",
+          "payment_value": "455.38"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 455.38,
+        "payment_total_brl": 455.38,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -344.15,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_018",
+            "order_id": "f396e1280028fa9c8c83111abee5f2e9",
+            "seller_id": "ccc4bbb5f32a6ab2b7066a4130f114e3",
+            "shipping_limit_date": "2018-07-19 04:31:53",
+            "carrier_handoff_date": "2018-07-18 12:06:00",
+            "handoff_variance_hours": -16.43,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_018",
+            "order_id": "f396e1280028fa9c8c83111abee5f2e9",
+            "seller_id": "f7ba60f8c3f99e7ee4042fdef03b70c4",
+            "shipping_limit_date": "2018-07-20 04:31:53",
+            "carrier_handoff_date": "2018-07-18 12:06:00",
+            "handoff_variance_hours": -40.43,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "unsupported_late_claim",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "6cdd53843498f92890544667809f1595",
+            "category_pt": "beleza_saude",
+            "category_en": "health_beauty",
+            "found_in_products": true
+          },
+          {
+            "product_id": "9b1954fdd0f9b4ef4ee2d267ac9de4bd",
+            "category_pt": "beleza_saude",
+            "category_en": "health_beauty",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_019",
+      "order_id": "a4e90af1c84c4455c7c4c65293ae2c78",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-04-20 11:56:40",
+      "order_approved_at": "2017-04-20 13:05:30",
+      "order_delivered_carrier_date": "2017-05-02 13:54:14",
+      "order_delivered_customer_date": "2017-05-22 15:25:48",
+      "order_estimated_delivery_date": "2017-05-10 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "f4d18451e6c35980e6898e36dfd6fb55",
+          "seller_id": "4a3ca9315b744ce9f8e9374361493884",
+          "shipping_limit_date": "2017-04-27 12:36:44",
+          "price": "48.90",
+          "freight_value": "11.74"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "f4d18451e6c35980e6898e36dfd6fb55",
+          "seller_id": "4a3ca9315b744ce9f8e9374361493884",
+          "shipping_limit_date": "2017-04-27 12:36:44",
+          "price": "48.90",
+          "freight_value": "11.74"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "4a3ca9315b744ce9f8e9374361493884",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2017-04-27 12:36:44",
+            "2017-04-27 12:36:44"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "10",
+          "payment_value": "121.28"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 121.28,
+        "payment_total_brl": 121.28,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 303.43,
+        "delivered_late": true,
+        "any_seller_late": true,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "4a3ca9315b744ce9f8e9374361493884",
+            "shipping_limit_date": "2017-04-27 12:36:44",
+            "handoff_variance_hours": 121.29,
+            "late_handoff": true
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_seller",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "e3301490c373db9263c15a73172d0c6f",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "c7c28a159a907d1d0ff580856daffa72",
+            "order_purchase_timestamp": "2017-04-20 11:56:40"
+          },
+          {
+            "order_id": "3ce16e50c1842ad30631811796a31afc",
+            "order_purchase_timestamp": "2017-03-29 16:12:13"
+          }
+        ],
+        "related_count": 2,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "f4d18451e6c35980e6898e36dfd6fb55",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          },
+          {
+            "product_id": "f4d18451e6c35980e6898e36dfd6fb55",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_020",
+      "order_id": "4f3f48cbedce0c316c688af6fc7e9c56",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-01-26 12:00:35",
+      "order_approved_at": "2018-01-30 05:31:54",
+      "order_delivered_carrier_date": "2018-02-19 17:18:48",
+      "order_delivered_customer_date": "2018-03-17 18:45:30",
+      "order_estimated_delivery_date": "2018-03-08 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "3eef0cb94ba82de806bb30ab743c7655",
+          "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+          "shipping_limit_date": "2018-02-13 04:30:43",
+          "price": "79.99",
+          "freight_value": "22.88"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "3eef0cb94ba82de806bb30ab743c7655",
+          "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+          "shipping_limit_date": "2018-02-13 04:30:43",
+          "price": "79.99",
+          "freight_value": "22.88"
+        },
+        {
+          "order_item_id": "3",
+          "product_id": "3eef0cb94ba82de806bb30ab743c7655",
+          "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+          "shipping_limit_date": "2018-02-13 04:30:43",
+          "price": "79.99",
+          "freight_value": "22.88"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+          "item_count": 3,
+          "shipping_limit_dates": [
+            "2018-02-13 04:30:43",
+            "2018-02-13 04:30:43",
+            "2018-02-13 04:30:43"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "boleto",
+          "payment_installments": "1",
+          "payment_value": "308.61"
+        }
+      ],
+      "computed": {
+        "item_count": 3,
+        "payment_count": 1,
+        "expected_total_brl": 308.61,
+        "payment_total_brl": 308.61,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 234.76,
+        "delivered_late": true,
+        "any_seller_late": true,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+            "shipping_limit_date": "2018-02-13 04:30:43",
+            "handoff_variance_hours": 156.8,
+            "late_handoff": true
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_seller",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "0dc81b520ef7db9cb44bb075e129dcf8",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "1fc147ecded099d8acf876cfaf66f731",
+            "order_purchase_timestamp": "2018-06-18 11:55:25"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "3eef0cb94ba82de806bb30ab743c7655",
+            "category_pt": "moveis_escritorio",
+            "category_en": "office_furniture",
+            "found_in_products": true
+          },
+          {
+            "product_id": "3eef0cb94ba82de806bb30ab743c7655",
+            "category_pt": "moveis_escritorio",
+            "category_en": "office_furniture",
+            "found_in_products": true
+          },
+          {
+            "product_id": "3eef0cb94ba82de806bb30ab743c7655",
+            "category_pt": "moveis_escritorio",
+            "category_en": "office_furniture",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_021",
+      "order_id": "cc8778d76e567b45082b7f52bce23095",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-04-21 16:45:16",
+      "order_approved_at": "2018-04-24 19:24:18",
+      "order_delivered_carrier_date": "2018-04-23 18:22:46",
+      "order_delivered_customer_date": "2018-04-30 22:16:47",
+      "order_estimated_delivery_date": "2018-05-29 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "909b87db6cb3a7ab26bd03cc59860136",
+          "seller_id": "de722cd6dad950a92b7d4f82673f8833",
+          "shipping_limit_date": "2018-04-26 17:30:45",
+          "price": "40.00",
+          "freight_value": "53.73"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "a1a97164f38cfb98511eb68e6b40ad94",
+          "seller_id": "1c68394e931a64f90ea236c5ea590300",
+          "shipping_limit_date": "2018-05-03 17:30:45",
+          "price": "67.91",
+          "freight_value": "3.95"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "1c68394e931a64f90ea236c5ea590300",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-05-03 17:30:45"
+          ]
+        },
+        {
+          "seller_id": "de722cd6dad950a92b7d4f82673f8833",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-04-26 17:30:45"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "3",
+          "payment_value": "165.59"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 165.59,
+        "payment_total_brl": 165.59,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -673.72,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_021",
+            "order_id": "cc8778d76e567b45082b7f52bce23095",
+            "seller_id": "1c68394e931a64f90ea236c5ea590300",
+            "shipping_limit_date": "2018-05-03 17:30:45",
+            "carrier_handoff_date": "2018-04-23 18:22:46",
+            "handoff_variance_hours": -239.13,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_021",
+            "order_id": "cc8778d76e567b45082b7f52bce23095",
+            "seller_id": "de722cd6dad950a92b7d4f82673f8833",
+            "shipping_limit_date": "2018-04-26 17:30:45",
+            "carrier_handoff_date": "2018-04-23 18:22:46",
+            "handoff_variance_hours": -71.13,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "unsupported_late_claim",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "909b87db6cb3a7ab26bd03cc59860136",
+            "category_pt": "informatica_acessorios",
+            "category_en": "computers_accessories",
+            "found_in_products": true
+          },
+          {
+            "product_id": "a1a97164f38cfb98511eb68e6b40ad94",
+            "category_pt": "informatica_acessorios",
+            "category_en": "computers_accessories",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_022",
+      "order_id": "ca0400dec2c292340c373e63b1c2c597",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-11-28 10:27:09",
+      "order_approved_at": "2017-11-28 10:40:55",
+      "order_delivered_carrier_date": "2017-11-29 21:11:41",
+      "order_delivered_customer_date": "2017-12-20 17:22:29",
+      "order_estimated_delivery_date": "2017-12-22 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "42bf9ee410b1247f0223626107834b87",
+          "seller_id": "751bdc4d83a466c7206cd42e8f426b03",
+          "shipping_limit_date": "2017-12-04 10:40:55",
+          "price": "169.99",
+          "freight_value": "19.43"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "42bf9ee410b1247f0223626107834b87",
+          "seller_id": "751bdc4d83a466c7206cd42e8f426b03",
+          "shipping_limit_date": "2017-12-04 10:40:55",
+          "price": "169.99",
+          "freight_value": "19.43"
+        },
+        {
+          "order_item_id": "3",
+          "product_id": "42bf9ee410b1247f0223626107834b87",
+          "seller_id": "751bdc4d83a466c7206cd42e8f426b03",
+          "shipping_limit_date": "2017-12-04 10:40:55",
+          "price": "169.99",
+          "freight_value": "19.43"
+        },
+        {
+          "order_item_id": "4",
+          "product_id": "42bf9ee410b1247f0223626107834b87",
+          "seller_id": "751bdc4d83a466c7206cd42e8f426b03",
+          "shipping_limit_date": "2017-12-04 10:40:55",
+          "price": "169.99",
+          "freight_value": "19.43"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "751bdc4d83a466c7206cd42e8f426b03",
+          "item_count": 4,
+          "shipping_limit_dates": [
+            "2017-12-04 10:40:55",
+            "2017-12-04 10:40:55",
+            "2017-12-04 10:40:55",
+            "2017-12-04 10:40:55"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "10",
+          "payment_value": "707.68"
+        },
+        {
+          "payment_sequential": "2",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "50.00"
+        }
+      ],
+      "computed": {
+        "item_count": 4,
+        "payment_count": 2,
+        "expected_total_brl": 757.68,
+        "payment_total_brl": 757.68,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -30.63,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "751bdc4d83a466c7206cd42e8f426b03",
+            "shipping_limit_date": "2017-12-04 10:40:55",
+            "handoff_variance_hours": -109.49,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "valid_split_payment",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": true,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "0aadc1d26d1c8b88a52c39a533ccea93",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "7aa62957446715905f98f714be58f580",
+            "order_purchase_timestamp": "2017-04-11 10:52:50"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "42bf9ee410b1247f0223626107834b87",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          },
+          {
+            "product_id": "42bf9ee410b1247f0223626107834b87",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          },
+          {
+            "product_id": "42bf9ee410b1247f0223626107834b87",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          },
+          {
+            "product_id": "42bf9ee410b1247f0223626107834b87",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_023",
+      "order_id": "9d0516ad96d793d308cec3c5929ed649",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-12-18 20:09:35",
+      "order_approved_at": "2017-12-18 21:11:14",
+      "order_delivered_carrier_date": "2017-12-20 08:55:28",
+      "order_delivered_customer_date": "2018-02-05 19:53:16",
+      "order_estimated_delivery_date": "2018-01-17 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "c4baedd846ed09b85f78a781b522f126",
+          "seller_id": "a1043bafd471dff536d0c462352beb48",
+          "shipping_limit_date": "2017-12-22 21:11:14",
+          "price": "89.99",
+          "freight_value": "50.50"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "c4baedd846ed09b85f78a781b522f126",
+          "seller_id": "a1043bafd471dff536d0c462352beb48",
+          "shipping_limit_date": "2017-12-22 21:11:14",
+          "price": "89.99",
+          "freight_value": "50.50"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "a1043bafd471dff536d0c462352beb48",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2017-12-22 21:11:14",
+            "2017-12-22 21:11:14"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "10",
+          "payment_value": "280.98"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 280.98,
+        "payment_total_brl": 280.98,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 475.89,
+        "delivered_late": true,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "a1043bafd471dff536d0c462352beb48",
+            "shipping_limit_date": "2017-12-22 21:11:14",
+            "handoff_variance_hours": -60.26,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_logistics",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "e11a1b428e150830944b665cb6b2d5da",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "1534abac962760cbb058568f7dffc105",
+            "order_purchase_timestamp": "2017-10-26 22:24:13"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "c4baedd846ed09b85f78a781b522f126",
+            "category_pt": "ferramentas_jardim",
+            "category_en": "garden_tools",
+            "found_in_products": true
+          },
+          {
+            "product_id": "c4baedd846ed09b85f78a781b522f126",
+            "category_pt": "ferramentas_jardim",
+            "category_en": "garden_tools",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_024",
+      "order_id": "6560fb10610771449cb0463c5ba12199",
+      "order_found": true,
+      "order_status": "canceled",
+      "order_purchase_timestamp": "2017-10-01 22:26:25",
+      "order_approved_at": "2017-10-01 22:35:22",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2017-10-27 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "dc2410804cf782c5d87dbcd201b74e9b",
+          "seller_id": "897060da8b9a21f655304d50fd935913",
+          "shipping_limit_date": "2017-10-05 22:35:22",
+          "price": "150.00",
+          "freight_value": "16.81"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "dc2410804cf782c5d87dbcd201b74e9b",
+          "seller_id": "897060da8b9a21f655304d50fd935913",
+          "shipping_limit_date": "2017-10-05 22:35:22",
+          "price": "150.00",
+          "freight_value": "16.81"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "897060da8b9a21f655304d50fd935913",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2017-10-05 22:35:22",
+            "2017-10-05 22:35:22"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "3",
+          "payment_value": "333.62"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 333.62,
+        "payment_total_brl": 333.62,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "897060da8b9a21f655304d50fd935913",
+            "shipping_limit_date": "2017-10-05 22:35:22",
+            "handoff_variance_hours": null,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "canceled_order_paid",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "dc2410804cf782c5d87dbcd201b74e9b",
+            "category_pt": "informatica_acessorios",
+            "category_en": "computers_accessories",
+            "found_in_products": true
+          },
+          {
+            "product_id": "dc2410804cf782c5d87dbcd201b74e9b",
+            "category_pt": "informatica_acessorios",
+            "category_en": "computers_accessories",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_025",
+      "order_id": "4cf6a6de996beb9d4b190c7983be98d9",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-10-04 18:12:57",
+      "order_approved_at": "2017-10-04 18:28:22",
+      "order_delivered_carrier_date": "2017-10-09 21:24:10",
+      "order_delivered_customer_date": "2017-10-12 17:43:26",
+      "order_estimated_delivery_date": "2017-10-27 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "0bcc3eeca39e1064258aa1e932269894",
+          "seller_id": "1f50f920176fa81dab994f9023523100",
+          "shipping_limit_date": "2017-10-10 18:28:22",
+          "price": "59.90",
+          "freight_value": "13.44"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "0bcc3eeca39e1064258aa1e932269894",
+          "seller_id": "1f50f920176fa81dab994f9023523100",
+          "shipping_limit_date": "2017-10-10 18:28:22",
+          "price": "59.90",
+          "freight_value": "13.44"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "1f50f920176fa81dab994f9023523100",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2017-10-10 18:28:22",
+            "2017-10-10 18:28:22"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "146.68"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 146.68,
+        "payment_total_brl": 146.68,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -342.28,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "1f50f920176fa81dab994f9023523100",
+            "shipping_limit_date": "2017-10-10 18:28:22",
+            "handoff_variance_hours": -21.07,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "unsupported_late_claim",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "4b979b432abe14a88cd0cde893952677",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "4e3cf72d676f793f15859c9ae34be2ad",
+            "order_purchase_timestamp": "2017-09-05 13:32:39"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "0bcc3eeca39e1064258aa1e932269894",
+            "category_pt": "ferramentas_jardim",
+            "category_en": "garden_tools",
+            "found_in_products": true
+          },
+          {
+            "product_id": "0bcc3eeca39e1064258aa1e932269894",
+            "category_pt": "ferramentas_jardim",
+            "category_en": "garden_tools",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_026",
+      "order_id": "9b4fc5c379134e1329bd48641ba285e3",
+      "order_found": true,
+      "order_status": "canceled",
+      "order_purchase_timestamp": "2017-07-24 13:22:29",
+      "order_approved_at": "2017-07-27 10:10:15",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2017-08-04 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "9f2597e311355defa12f1491420d40d5",
+          "seller_id": "8132b9bd16876e1b0f8808d43825dd48",
+          "shipping_limit_date": "2017-08-02 10:10:15",
+          "price": "325.00",
+          "freight_value": "10.02"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "9f2597e311355defa12f1491420d40d5",
+          "seller_id": "8132b9bd16876e1b0f8808d43825dd48",
+          "shipping_limit_date": "2017-08-02 10:10:15",
+          "price": "325.00",
+          "freight_value": "10.02"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "8132b9bd16876e1b0f8808d43825dd48",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2017-08-02 10:10:15",
+            "2017-08-02 10:10:15"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "6",
+          "payment_value": "670.04"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 670.04,
+        "payment_total_brl": 670.04,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "8132b9bd16876e1b0f8808d43825dd48",
+            "shipping_limit_date": "2017-08-02 10:10:15",
+            "handoff_variance_hours": null,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "canceled_order_paid",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "9f2597e311355defa12f1491420d40d5",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          },
+          {
+            "product_id": "9f2597e311355defa12f1491420d40d5",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_027",
+      "order_id": "9a71f055d972d1ebacec9df7376ff1e3",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-03-13 13:18:23",
+      "order_approved_at": "2018-03-13 13:30:29",
+      "order_delivered_carrier_date": "2018-03-14 19:27:24",
+      "order_delivered_customer_date": "2018-04-19 18:48:29",
+      "order_estimated_delivery_date": "2018-04-04 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "6c712952b8ef62f8d06a0314917400c8",
+          "seller_id": "620c87c171fb2a6dd6e8bb4dec959fc6",
+          "shipping_limit_date": "2018-03-19 13:30:29",
+          "price": "69.90",
+          "freight_value": "15.19"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "6c712952b8ef62f8d06a0314917400c8",
+          "seller_id": "620c87c171fb2a6dd6e8bb4dec959fc6",
+          "shipping_limit_date": "2018-03-19 13:30:29",
+          "price": "69.90",
+          "freight_value": "15.19"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "620c87c171fb2a6dd6e8bb4dec959fc6",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2018-03-19 13:30:29",
+            "2018-03-19 13:30:29"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "3",
+          "payment_value": "170.18"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 170.18,
+        "payment_total_brl": 170.18,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 378.81,
+        "delivered_late": true,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "620c87c171fb2a6dd6e8bb4dec959fc6",
+            "shipping_limit_date": "2018-03-19 13:30:29",
+            "handoff_variance_hours": -114.05,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_logistics",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "3f1ae9854823f7c0a8027bd994b2ce64",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "9165d656c399c6eac7a6a00dd6e02e7f",
+            "order_purchase_timestamp": "2018-04-03 17:00:04"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "6c712952b8ef62f8d06a0314917400c8",
+            "category_pt": "beleza_saude",
+            "category_en": "health_beauty",
+            "found_in_products": true
+          },
+          {
+            "product_id": "6c712952b8ef62f8d06a0314917400c8",
+            "category_pt": "beleza_saude",
+            "category_en": "health_beauty",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_028",
+      "order_id": "1118f05e23d1a8082fa47f8a377de658",
+      "order_found": true,
+      "order_status": "canceled",
+      "order_purchase_timestamp": "2018-08-07 15:05:23",
+      "order_approved_at": "2018-08-07 15:15:29",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2018-08-13 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "49f19939bc5c8639e06c36d3bf01ee98",
+          "seller_id": "81783131d2a97c8d44d406a4be81b5d9",
+          "shipping_limit_date": "2018-08-09 15:15:29",
+          "price": "113.10",
+          "freight_value": "8.21"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "49f19939bc5c8639e06c36d3bf01ee98",
+          "seller_id": "81783131d2a97c8d44d406a4be81b5d9",
+          "shipping_limit_date": "2018-08-09 15:15:29",
+          "price": "113.10",
+          "freight_value": "8.21"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "81783131d2a97c8d44d406a4be81b5d9",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2018-08-09 15:15:29",
+            "2018-08-09 15:15:29"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "3",
+          "payment_value": "242.62"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 242.62,
+        "payment_total_brl": 242.62,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "81783131d2a97c8d44d406a4be81b5d9",
+            "shipping_limit_date": "2018-08-09 15:15:29",
+            "handoff_variance_hours": null,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "canceled_order_paid",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "49f19939bc5c8639e06c36d3bf01ee98",
+            "category_pt": "brinquedos",
+            "category_en": "toys",
+            "found_in_products": true
+          },
+          {
+            "product_id": "49f19939bc5c8639e06c36d3bf01ee98",
+            "category_pt": "brinquedos",
+            "category_en": "toys",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_029",
+      "order_id": "b69321fb7d3000994c5a2b55c4f3cb01",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-12-03 20:14:21",
+      "order_approved_at": "2017-12-03 20:24:40",
+      "order_delivered_carrier_date": "2017-12-06 13:53:06",
+      "order_delivered_customer_date": "2017-12-14 20:22:50",
+      "order_estimated_delivery_date": "2017-12-27 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "b7605b5b483063d12bd90a772bff9d21",
+          "seller_id": "4a3ca9315b744ce9f8e9374361493884",
+          "shipping_limit_date": "2017-12-07 20:24:40",
+          "price": "48.00",
+          "freight_value": "12.91"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "8adde8ed66e628e94f29b9832156ab08",
+          "seller_id": "d20b021d3efdf267a402c402a48ea64b",
+          "shipping_limit_date": "2017-12-07 20:24:40",
+          "price": "46.99",
+          "freight_value": "11.62"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "4a3ca9315b744ce9f8e9374361493884",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2017-12-07 20:24:40"
+          ]
+        },
+        {
+          "seller_id": "d20b021d3efdf267a402c402a48ea64b",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2017-12-07 20:24:40"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "2",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "92.79"
+        },
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "26.73"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 2,
+        "expected_total_brl": 119.52,
+        "payment_total_brl": 119.52,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -291.62,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_029",
+            "order_id": "b69321fb7d3000994c5a2b55c4f3cb01",
+            "seller_id": "4a3ca9315b744ce9f8e9374361493884",
+            "shipping_limit_date": "2017-12-07 20:24:40",
+            "carrier_handoff_date": "2017-12-06 13:53:06",
+            "handoff_variance_hours": -30.53,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_029",
+            "order_id": "b69321fb7d3000994c5a2b55c4f3cb01",
+            "seller_id": "d20b021d3efdf267a402c402a48ea64b",
+            "shipping_limit_date": "2017-12-07 20:24:40",
+            "carrier_handoff_date": "2017-12-06 13:53:06",
+            "handoff_variance_hours": -30.53,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "valid_split_payment",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": true,
+        "repeat_customer": true,
+        "multiple_categories": true
+      },
+      "customer_context": {
+        "customer_unique_id": "19f8fcd23ed70e29220a6a2f13ecd911",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "9a43b717c408493ff788aeb5d11d0684",
+            "order_purchase_timestamp": "2017-11-02 20:28:53"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "b7605b5b483063d12bd90a772bff9d21",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          },
+          {
+            "product_id": "8adde8ed66e628e94f29b9832156ab08",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_030",
+      "order_id": "676e40056867189a1b3599f3e646f421",
+      "order_found": true,
+      "order_status": "canceled",
+      "order_purchase_timestamp": "2017-04-07 21:12:31",
+      "order_approved_at": "2017-04-07 21:25:08",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2017-05-03 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "30a6a74ad9391b95bfc088f875ce8cfc",
+          "seller_id": "38e679b9e0064cd94c6f035707344dae",
+          "shipping_limit_date": "2017-04-12 21:25:08",
+          "price": "25.18",
+          "freight_value": "15.56"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "30a6a74ad9391b95bfc088f875ce8cfc",
+          "seller_id": "38e679b9e0064cd94c6f035707344dae",
+          "shipping_limit_date": "2017-04-12 21:25:08",
+          "price": "25.18",
+          "freight_value": "15.56"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "38e679b9e0064cd94c6f035707344dae",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2017-04-12 21:25:08",
+            "2017-04-12 21:25:08"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "81.48"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 81.48,
+        "payment_total_brl": 81.48,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "38e679b9e0064cd94c6f035707344dae",
+            "shipping_limit_date": "2017-04-12 21:25:08",
+            "handoff_variance_hours": null,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "canceled_order_paid",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "30a6a74ad9391b95bfc088f875ce8cfc",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          },
+          {
+            "product_id": "30a6a74ad9391b95bfc088f875ce8cfc",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_031",
+      "order_id": "72fa449394ed9dc9093819f93ca563af",
+      "order_found": true,
+      "order_status": "unavailable",
+      "order_purchase_timestamp": "2017-05-26 17:19:49",
+      "order_approved_at": "2017-05-30 05:02:23",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2017-06-16 00:00:00",
+      "item_breakdown": [],
+      "seller_breakdown": [],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "boleto",
+          "payment_installments": "1",
+          "payment_value": "138.92"
+        }
+      ],
+      "computed": {
+        "item_count": 0,
+        "payment_count": 1,
+        "expected_total_brl": null,
+        "payment_total_brl": 138.92,
+        "difference_brl": null,
+        "reconciled": null,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": []
+      },
+      "primary_issue": "unavailable_order_paid",
+      "secondary_issues": {
+        "multi_item_order": false,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "af51e8dd1c30737ba2dd0ece8cfa294d",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "b6b73b9c0cab8ac7a2b02a49623d4cfe",
+            "order_purchase_timestamp": "2017-07-04 13:25:07"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": []
+      }
+    },
+    {
+      "case_id": "EC_032",
+      "order_id": "d3782eb2976abf986175941c51364aab",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-12-06 21:38:12",
+      "order_approved_at": "2017-12-06 21:52:51",
+      "order_delivered_carrier_date": "2017-12-20 21:13:05",
+      "order_delivered_customer_date": "2018-01-02 12:18:43",
+      "order_estimated_delivery_date": "2017-12-29 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "a7906a8a69acf5b0cb256882e741896a",
+          "seller_id": "76d5af76d0271110f9af36c92573f765",
+          "shipping_limit_date": "2017-12-12 21:52:51",
+          "price": "929.00",
+          "freight_value": "21.09"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "197f7d1d3a8b0bf0c8f0394ff71b574b",
+          "seller_id": "76d5af76d0271110f9af36c92573f765",
+          "shipping_limit_date": "2017-12-12 21:52:51",
+          "price": "88.00",
+          "freight_value": "10.55"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "76d5af76d0271110f9af36c92573f765",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2017-12-12 21:52:51",
+            "2017-12-12 21:52:51"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "2",
+          "payment_value": "1048.64"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 1048.64,
+        "payment_total_brl": 1048.64,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 108.31,
+        "delivered_late": true,
+        "any_seller_late": true,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "76d5af76d0271110f9af36c92573f765",
+            "shipping_limit_date": "2017-12-12 21:52:51",
+            "handoff_variance_hours": 191.34,
+            "late_handoff": true
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_seller",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": true
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "a7906a8a69acf5b0cb256882e741896a",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          },
+          {
+            "product_id": "197f7d1d3a8b0bf0c8f0394ff71b574b",
+            "category_pt": "construcao_ferramentas_iluminacao",
+            "category_en": "construction_tools_lights",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_033",
+      "order_id": "edefc0fa09c98cc491e9d2cf95ee4a5f",
+      "order_found": true,
+      "order_status": "unavailable",
+      "order_purchase_timestamp": "2017-02-12 20:05:08",
+      "order_approved_at": "2017-02-12 20:15:22",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2017-03-10 00:00:00",
+      "item_breakdown": [],
+      "seller_breakdown": [],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "35.96"
+        }
+      ],
+      "computed": {
+        "item_count": 0,
+        "payment_count": 1,
+        "expected_total_brl": null,
+        "payment_total_brl": 35.96,
+        "difference_brl": null,
+        "reconciled": null,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": []
+      },
+      "primary_issue": "unavailable_order_paid",
+      "secondary_issues": {
+        "multi_item_order": false,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "f019bdb8008924769fe88319cddedda9",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "b345a3528956237e1d8907b94d5e5829",
+            "order_purchase_timestamp": "2018-02-28 12:07:29"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": []
+      }
+    },
+    {
+      "case_id": "EC_034",
+      "order_id": "b210c676cae65f95f7e08a49d195e1a1",
+      "order_found": true,
+      "order_status": "unavailable",
+      "order_purchase_timestamp": "2017-07-21 14:40:21",
+      "order_approved_at": "2017-07-21 14:55:15",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2017-08-16 00:00:00",
+      "item_breakdown": [],
+      "seller_breakdown": [],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "2",
+          "payment_value": "85.14"
+        }
+      ],
+      "computed": {
+        "item_count": 0,
+        "payment_count": 1,
+        "expected_total_brl": null,
+        "payment_total_brl": 85.14,
+        "difference_brl": null,
+        "reconciled": null,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": []
+      },
+      "primary_issue": "unavailable_order_paid",
+      "secondary_issues": {
+        "multi_item_order": false,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "ec9c7ebb2a345ccd42c46b94ecb4d319",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "0b1e73fa546894ad7310916b480de067",
+            "order_purchase_timestamp": "2017-01-11 11:21:23"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": []
+      }
+    },
+    {
+      "case_id": "EC_035",
+      "order_id": "ae443cb420061bab1f2c5e3ad279fde8",
+      "order_found": true,
+      "order_status": "unavailable",
+      "order_purchase_timestamp": "2018-03-03 09:32:36",
+      "order_approved_at": "2018-03-03 09:48:36",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2018-03-28 00:00:00",
+      "item_breakdown": [],
+      "seller_breakdown": [],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "3",
+          "payment_value": "132.37"
+        }
+      ],
+      "computed": {
+        "item_count": 0,
+        "payment_count": 1,
+        "expected_total_brl": null,
+        "payment_total_brl": 132.37,
+        "difference_brl": null,
+        "reconciled": null,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": []
+      },
+      "primary_issue": "unavailable_order_paid",
+      "secondary_issues": {
+        "multi_item_order": false,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "6e14116d3471123fcf057c203fd7e801",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "f442020e13b718d40746ce039d97b4c2",
+            "order_purchase_timestamp": "2018-01-04 15:29:14"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": []
+      }
+    },
+    {
+      "case_id": "EC_036",
+      "order_id": "201797d3f567dc70cc5732ecf055e346",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-03-18 18:39:19",
+      "order_approved_at": "2018-03-19 18:35:34",
+      "order_delivered_carrier_date": "2018-03-20 22:51:45",
+      "order_delivered_customer_date": "2018-03-27 16:42:16",
+      "order_estimated_delivery_date": "2018-04-12 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "a0b7d5a992ccda646f2d34e418fff5a0",
+          "seller_id": "95f83f51203c626648c875dd41874c7f",
+          "shipping_limit_date": "2018-03-23 18:31:28",
+          "price": "69.90",
+          "freight_value": "15.35"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "188d0b148e6d1c86faffe0d73c3f2dad",
+          "seller_id": "23613d49c3ac2bd302259e55c06c050c",
+          "shipping_limit_date": "2018-03-23 18:31:28",
+          "price": "45.90",
+          "freight_value": "30.71"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "23613d49c3ac2bd302259e55c06c050c",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-03-23 18:31:28"
+          ]
+        },
+        {
+          "seller_id": "95f83f51203c626648c875dd41874c7f",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-03-23 18:31:28"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "2",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "9.92"
+        },
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "8",
+          "payment_value": "151.94"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 2,
+        "expected_total_brl": 161.86,
+        "payment_total_brl": 161.86,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -367.3,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_036",
+            "order_id": "201797d3f567dc70cc5732ecf055e346",
+            "seller_id": "23613d49c3ac2bd302259e55c06c050c",
+            "shipping_limit_date": "2018-03-23 18:31:28",
+            "carrier_handoff_date": "2018-03-20 22:51:45",
+            "handoff_variance_hours": -67.66,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_036",
+            "order_id": "201797d3f567dc70cc5732ecf055e346",
+            "seller_id": "95f83f51203c626648c875dd41874c7f",
+            "shipping_limit_date": "2018-03-23 18:31:28",
+            "carrier_handoff_date": "2018-03-20 22:51:45",
+            "handoff_variance_hours": -67.66,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "valid_split_payment",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": true,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "a0b7d5a992ccda646f2d34e418fff5a0",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          },
+          {
+            "product_id": "188d0b148e6d1c86faffe0d73c3f2dad",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_037",
+      "order_id": "9f5bd892aa4c461b116e5c163f16b40a",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-02-20 21:00:39",
+      "order_approved_at": "2018-02-20 21:15:43",
+      "order_delivered_carrier_date": "2018-02-22 20:37:22",
+      "order_delivered_customer_date": "2018-03-16 10:38:40",
+      "order_estimated_delivery_date": "2018-03-12 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "da6f9d8ce4950ad572b7b4fe7d7e6c90",
+          "seller_id": "8b28d096634035667e8263d57ba3368c",
+          "shipping_limit_date": "2018-02-26 21:15:43",
+          "price": "97.90",
+          "freight_value": "12.19"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "da6f9d8ce4950ad572b7b4fe7d7e6c90",
+          "seller_id": "8b28d096634035667e8263d57ba3368c",
+          "shipping_limit_date": "2018-02-26 21:15:43",
+          "price": "97.90",
+          "freight_value": "12.19"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "8b28d096634035667e8263d57ba3368c",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2018-02-26 21:15:43",
+            "2018-02-26 21:15:43"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "6",
+          "payment_value": "220.18"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 220.18,
+        "payment_total_brl": 220.18,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 106.64,
+        "delivered_late": true,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "8b28d096634035667e8263d57ba3368c",
+            "shipping_limit_date": "2018-02-26 21:15:43",
+            "handoff_variance_hours": -96.64,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_logistics",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "317f563ca3576550955f39a346b15be5",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "074054ad3d2e5ee3fc6f098d06f321f9",
+            "order_purchase_timestamp": "2018-01-23 23:24:25"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "da6f9d8ce4950ad572b7b4fe7d7e6c90",
+            "category_pt": "beleza_saude",
+            "category_en": "health_beauty",
+            "found_in_products": true
+          },
+          {
+            "product_id": "da6f9d8ce4950ad572b7b4fe7d7e6c90",
+            "category_pt": "beleza_saude",
+            "category_en": "health_beauty",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_038",
+      "order_id": "efcd8852328a37fca811747c09c6fb69",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-05-21 08:01:40",
+      "order_approved_at": "2017-05-22 10:39:14",
+      "order_delivered_carrier_date": "2017-05-22 12:48:50",
+      "order_delivered_customer_date": "2017-05-24 15:05:49",
+      "order_estimated_delivery_date": "2017-06-02 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "cf8c83ef74f69705d1bec196473b1b45",
+          "seller_id": "520b493b57809f446cb0a233bb3e25c7",
+          "shipping_limit_date": "2017-05-25 09:31:35",
+          "price": "20.00",
+          "freight_value": "9.94"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "cf8c83ef74f69705d1bec196473b1b45",
+          "seller_id": "520b493b57809f446cb0a233bb3e25c7",
+          "shipping_limit_date": "2017-05-25 09:31:35",
+          "price": "20.00",
+          "freight_value": "9.94"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "520b493b57809f446cb0a233bb3e25c7",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2017-05-25 09:31:35",
+            "2017-05-25 09:31:35"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "59.88"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 59.88,
+        "payment_total_brl": 59.88,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -200.9,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "520b493b57809f446cb0a233bb3e25c7",
+            "shipping_limit_date": "2017-05-25 09:31:35",
+            "handoff_variance_hours": -68.71,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "unsupported_late_claim",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "9b7fcfa05fb6f8b88fea3d74a6ba77d6",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "44d14514a06127f72cd96745ed0eed21",
+            "order_purchase_timestamp": "2018-07-08 08:30:55"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "cf8c83ef74f69705d1bec196473b1b45",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          },
+          {
+            "product_id": "cf8c83ef74f69705d1bec196473b1b45",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_039",
+      "order_id": "8ac5066a163c60c1ae9bf17200df3dd1",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-02-08 00:22:34",
+      "order_approved_at": "2018-02-08 01:35:40",
+      "order_delivered_carrier_date": "2018-02-21 09:26:40",
+      "order_delivered_customer_date": "2018-03-31 13:51:44",
+      "order_estimated_delivery_date": "2018-03-14 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "e53e557d5a159f5aa2c5e995dfdf244b",
+          "seller_id": "88460e8ebdecbfecb5f9601833981930",
+          "shipping_limit_date": "2018-02-14 01:35:40",
+          "price": "74.90",
+          "freight_value": "15.27"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "e53e557d5a159f5aa2c5e995dfdf244b",
+          "seller_id": "88460e8ebdecbfecb5f9601833981930",
+          "shipping_limit_date": "2018-02-14 01:35:40",
+          "price": "74.90",
+          "freight_value": "15.27"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "88460e8ebdecbfecb5f9601833981930",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2018-02-14 01:35:40",
+            "2018-02-14 01:35:40"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "2",
+          "payment_value": "180.34"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 180.34,
+        "payment_total_brl": 180.34,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 421.86,
+        "delivered_late": true,
+        "any_seller_late": true,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "88460e8ebdecbfecb5f9601833981930",
+            "shipping_limit_date": "2018-02-14 01:35:40",
+            "handoff_variance_hours": 175.85,
+            "late_handoff": true
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_seller",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "bce006e903be688f122a39f45b210090",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "6af5d028aa14031c4afa3b5dd2d427ab",
+            "order_purchase_timestamp": "2018-05-11 13:24:45"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "e53e557d5a159f5aa2c5e995dfdf244b",
+            "category_pt": "informatica_acessorios",
+            "category_en": "computers_accessories",
+            "found_in_products": true
+          },
+          {
+            "product_id": "e53e557d5a159f5aa2c5e995dfdf244b",
+            "category_pt": "informatica_acessorios",
+            "category_en": "computers_accessories",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_040",
+      "order_id": "992cbe3e064cd39f9ccde60a29ffcd3c",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-01-16 07:02:55",
+      "order_approved_at": "2018-01-16 21:11:44",
+      "order_delivered_carrier_date": "2018-01-18 19:13:36",
+      "order_delivered_customer_date": "2018-02-26 21:22:10",
+      "order_estimated_delivery_date": "2018-02-09 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "fe4dece0c663ba4f1f9f2d04d3b93a97",
+          "seller_id": "5b581417df4480f632484ba681e53944",
+          "shipping_limit_date": "2018-01-22 21:11:44",
+          "price": "99.90",
+          "freight_value": "37.99"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "db7e6804f1a8206a7e51c9a741a09d9e",
+          "seller_id": "5b581417df4480f632484ba681e53944",
+          "shipping_limit_date": "2018-01-22 21:11:44",
+          "price": "189.00",
+          "freight_value": "37.99"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "5b581417df4480f632484ba681e53944",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2018-01-22 21:11:44",
+            "2018-01-22 21:11:44"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "boleto",
+          "payment_installments": "1",
+          "payment_value": "364.88"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 364.88,
+        "payment_total_brl": 364.88,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 429.37,
+        "delivered_late": true,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "5b581417df4480f632484ba681e53944",
+            "shipping_limit_date": "2018-01-22 21:11:44",
+            "handoff_variance_hours": -97.97,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_logistics",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": true
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "fe4dece0c663ba4f1f9f2d04d3b93a97",
+            "category_pt": "cool_stuff",
+            "category_en": "cool_stuff",
+            "found_in_products": true
+          },
+          {
+            "product_id": "db7e6804f1a8206a7e51c9a741a09d9e",
+            "category_pt": "brinquedos",
+            "category_en": "toys",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_041",
+      "order_id": "614bc59c7d5e038587336616e3198e33",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-12-29 17:17:03",
+      "order_approved_at": "2017-12-29 17:27:24",
+      "order_delivered_carrier_date": "2018-01-02 17:33:15",
+      "order_delivered_customer_date": "2018-01-04 20:51:53",
+      "order_estimated_delivery_date": "2018-01-18 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "ac2075f88185bb528b66bfb7a5646369",
+          "seller_id": "7e3f87d16fb353f408d467e74fbd8014",
+          "shipping_limit_date": "2018-01-05 17:27:24",
+          "price": "59.90",
+          "freight_value": "12.69"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "f9f260f8a0d16df18bcc7248495d779c",
+          "seller_id": "30a2f535bb48308f991d0b9ad4a8c4bb",
+          "shipping_limit_date": "2018-01-05 17:27:24",
+          "price": "49.90",
+          "freight_value": "3.81"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "30a2f535bb48308f991d0b9ad4a8c4bb",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-01-05 17:27:24"
+          ]
+        },
+        {
+          "seller_id": "7e3f87d16fb353f408d467e74fbd8014",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-01-05 17:27:24"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "2.22"
+        },
+        {
+          "payment_sequential": "2",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "124.08"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 2,
+        "expected_total_brl": 126.3,
+        "payment_total_brl": 126.3,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -315.14,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_041",
+            "order_id": "614bc59c7d5e038587336616e3198e33",
+            "seller_id": "30a2f535bb48308f991d0b9ad4a8c4bb",
+            "shipping_limit_date": "2018-01-05 17:27:24",
+            "carrier_handoff_date": "2018-01-02 17:33:15",
+            "handoff_variance_hours": -71.9,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_041",
+            "order_id": "614bc59c7d5e038587336616e3198e33",
+            "seller_id": "7e3f87d16fb353f408d467e74fbd8014",
+            "shipping_limit_date": "2018-01-05 17:27:24",
+            "carrier_handoff_date": "2018-01-02 17:33:15",
+            "handoff_variance_hours": -71.9,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "valid_split_payment",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": true,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "ac2075f88185bb528b66bfb7a5646369",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          },
+          {
+            "product_id": "f9f260f8a0d16df18bcc7248495d779c",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_042",
+      "order_id": "0c65eb5a1415db7a20dfc869c9277e7a",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-08-23 11:48:42",
+      "order_approved_at": "2017-08-23 12:06:16",
+      "order_delivered_carrier_date": "2017-09-21 20:47:15",
+      "order_delivered_customer_date": "2017-09-29 11:40:16",
+      "order_estimated_delivery_date": "2017-09-21 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "9388e84da6051e85eb86fc653c3aa64f",
+          "seller_id": "cce6ab8d1682639fe45ab70234f1665f",
+          "shipping_limit_date": "2017-09-04 12:06:16",
+          "price": "40.00",
+          "freight_value": "17.60"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "cce6ab8d1682639fe45ab70234f1665f",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2017-09-04 12:06:16"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "3",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "30.89"
+        },
+        {
+          "payment_sequential": "2",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "8.59"
+        },
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "18.12"
+        }
+      ],
+      "computed": {
+        "item_count": 1,
+        "payment_count": 3,
+        "expected_total_brl": 57.6,
+        "payment_total_brl": 57.6,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 203.67,
+        "delivered_late": true,
+        "any_seller_late": true,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "cce6ab8d1682639fe45ab70234f1665f",
+            "shipping_limit_date": "2017-09-04 12:06:16",
+            "handoff_variance_hours": 416.68,
+            "late_handoff": true
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_seller",
+      "secondary_issues": {
+        "multi_item_order": false,
+        "multi_seller_order": false,
+        "split_payment": true,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "53c84ac43bbfafb7a6b5d9076ab423c7",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "765d8e5f6a9d496c895d21bb271ff1e8",
+            "order_purchase_timestamp": "2017-08-23 11:48:44"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "9388e84da6051e85eb86fc653c3aa64f",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_043",
+      "order_id": "e58fb7bfd033514475ab0883ded704f4",
+      "order_found": true,
+      "order_status": "unavailable",
+      "order_purchase_timestamp": "2017-10-20 07:33:10",
+      "order_approved_at": "2017-10-21 03:07:30",
+      "order_delivered_carrier_date": "",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2017-11-10 00:00:00",
+      "item_breakdown": [],
+      "seller_breakdown": [],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "boleto",
+          "payment_installments": "1",
+          "payment_value": "18.37"
+        }
+      ],
+      "computed": {
+        "item_count": 0,
+        "payment_count": 1,
+        "expected_total_brl": null,
+        "payment_total_brl": 18.37,
+        "difference_brl": null,
+        "reconciled": null,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": []
+      },
+      "primary_issue": "unavailable_order_paid",
+      "secondary_issues": {
+        "multi_item_order": false,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "8cda74bcb48b709a90e5441e19b1d759",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "ceb533871105f7cda81fafc19e1ee38e",
+            "order_purchase_timestamp": "2017-10-20 07:33:11"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": []
+      }
+    },
+    {
+      "case_id": "EC_044",
+      "order_id": "a833e4af2b4c893929b9f3adce3ecbeb",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-08-19 10:47:22",
+      "order_approved_at": "2018-08-20 11:30:07",
+      "order_delivered_carrier_date": "2018-08-21 10:41:00",
+      "order_delivered_customer_date": "2018-08-29 19:19:40",
+      "order_estimated_delivery_date": "2018-09-14 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "9474f3c0da0c4fd0bdf88cf6ac1b5d04",
+          "seller_id": "2b3b9ce054da76a7428df143a567b156",
+          "shipping_limit_date": "2018-08-22 11:30:07",
+          "price": "39.00",
+          "freight_value": "10.55"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "817e1c2d22418c36386406ccacfa53e8",
+          "seller_id": "624f4ece8da4aafb77699233d480f8ef",
+          "shipping_limit_date": "2018-08-27 11:30:07",
+          "price": "159.00",
+          "freight_value": "52.72"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "2b3b9ce054da76a7428df143a567b156",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-08-22 11:30:07"
+          ]
+        },
+        {
+          "seller_id": "624f4ece8da4aafb77699233d480f8ef",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-08-27 11:30:07"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "1",
+          "payment_value": "261.27"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 261.27,
+        "payment_total_brl": 261.27,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -364.67,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_044",
+            "order_id": "a833e4af2b4c893929b9f3adce3ecbeb",
+            "seller_id": "2b3b9ce054da76a7428df143a567b156",
+            "shipping_limit_date": "2018-08-22 11:30:07",
+            "carrier_handoff_date": "2018-08-21 10:41:00",
+            "handoff_variance_hours": -24.82,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_044",
+            "order_id": "a833e4af2b4c893929b9f3adce3ecbeb",
+            "seller_id": "624f4ece8da4aafb77699233d480f8ef",
+            "shipping_limit_date": "2018-08-27 11:30:07",
+            "carrier_handoff_date": "2018-08-21 10:41:00",
+            "handoff_variance_hours": -144.82,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "unsupported_late_claim",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "9474f3c0da0c4fd0bdf88cf6ac1b5d04",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          },
+          {
+            "product_id": "817e1c2d22418c36386406ccacfa53e8",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_045",
+      "order_id": "fe64170e936bc5f6a6a41def260984b9",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-04-28 17:18:07",
+      "order_approved_at": "2018-04-28 17:33:39",
+      "order_delivered_carrier_date": "2018-05-02 14:24:00",
+      "order_delivered_customer_date": "2018-05-03 19:11:31",
+      "order_estimated_delivery_date": "2018-05-22 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "81b6c7c058add831803fcbba6dcc1df2",
+          "seller_id": "da8622b14eb17ae2831f4ac5b9dab84a",
+          "shipping_limit_date": "2018-05-04 17:30:27",
+          "price": "99.90",
+          "freight_value": "18.02"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "78efe838c04bbc568be034082200ac20",
+          "seller_id": "0241d4d5d36f10f80c644447315af0bd",
+          "shipping_limit_date": "2018-05-04 17:30:27",
+          "price": "99.90",
+          "freight_value": "15.54"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "0241d4d5d36f10f80c644447315af0bd",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-05-04 17:30:27"
+          ]
+        },
+        {
+          "seller_id": "da8622b14eb17ae2831f4ac5b9dab84a",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-05-04 17:30:27"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "5",
+          "payment_value": "233.36"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 233.36,
+        "payment_total_brl": 233.36,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -436.81,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_045",
+            "order_id": "fe64170e936bc5f6a6a41def260984b9",
+            "seller_id": "0241d4d5d36f10f80c644447315af0bd",
+            "shipping_limit_date": "2018-05-04 17:30:27",
+            "carrier_handoff_date": "2018-05-02 14:24:00",
+            "handoff_variance_hours": -51.11,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_045",
+            "order_id": "fe64170e936bc5f6a6a41def260984b9",
+            "seller_id": "da8622b14eb17ae2831f4ac5b9dab84a",
+            "shipping_limit_date": "2018-05-04 17:30:27",
+            "carrier_handoff_date": "2018-05-02 14:24:00",
+            "handoff_variance_hours": -51.11,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "unsupported_late_claim",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": true
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "81b6c7c058add831803fcbba6dcc1df2",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          },
+          {
+            "product_id": "78efe838c04bbc568be034082200ac20",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_046",
+      "order_id": "0e3ec3c17b64c6cc7bc01bba21e7afdf",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-05-10 16:20:36",
+      "order_approved_at": "2017-05-10 16:30:12",
+      "order_delivered_carrier_date": "2017-05-17 10:03:46",
+      "order_delivered_customer_date": "2017-06-08 05:47:38",
+      "order_estimated_delivery_date": "2017-05-26 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "c857b96593773e940454e76efa8eabb3",
+          "seller_id": "cca3071e3e9bb7d12640c9fbe2301306",
+          "shipping_limit_date": "2017-05-16 16:30:12",
+          "price": "59.90",
+          "freight_value": "12.76"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "c857b96593773e940454e76efa8eabb3",
+          "seller_id": "cca3071e3e9bb7d12640c9fbe2301306",
+          "shipping_limit_date": "2017-05-16 16:30:12",
+          "price": "59.90",
+          "freight_value": "12.76"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "cca3071e3e9bb7d12640c9fbe2301306",
+          "item_count": 2,
+          "shipping_limit_dates": [
+            "2017-05-16 16:30:12",
+            "2017-05-16 16:30:12"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "2",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "25.84"
+        },
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "5",
+          "payment_value": "119.48"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 2,
+        "expected_total_brl": 145.32,
+        "payment_total_brl": 145.32,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 317.79,
+        "delivered_late": true,
+        "any_seller_late": true,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "cca3071e3e9bb7d12640c9fbe2301306",
+            "shipping_limit_date": "2017-05-16 16:30:12",
+            "handoff_variance_hours": 17.56,
+            "late_handoff": true
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_seller",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": true,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "c857b96593773e940454e76efa8eabb3",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          },
+          {
+            "product_id": "c857b96593773e940454e76efa8eabb3",
+            "category_pt": "moveis_decoracao",
+            "category_en": "furniture_decor",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_047",
+      "order_id": "2cfc79d9582e9135c0a9b61fa60e6b21",
+      "order_found": true,
+      "order_status": "canceled",
+      "order_purchase_timestamp": "2018-02-19 17:11:34",
+      "order_approved_at": "2018-02-19 17:20:52",
+      "order_delivered_carrier_date": "2018-02-20 18:58:43",
+      "order_delivered_customer_date": "",
+      "order_estimated_delivery_date": "2018-03-15 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "6bd248f93425ceeb625a8a97e2404112",
+          "seller_id": "dbc22125167c298ef99da25668e1011f",
+          "shipping_limit_date": "2018-02-23 17:20:52",
+          "price": "59.90",
+          "freight_value": "19.66"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "dbc22125167c298ef99da25668e1011f",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-02-23 17:20:52"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "79.56"
+        }
+      ],
+      "computed": {
+        "item_count": 1,
+        "payment_count": 1,
+        "expected_total_brl": 79.56,
+        "payment_total_brl": 79.56,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": null,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "dbc22125167c298ef99da25668e1011f",
+            "shipping_limit_date": "2018-02-23 17:20:52",
+            "handoff_variance_hours": -70.37,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "canceled_order_paid",
+      "secondary_issues": {
+        "multi_item_order": false,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "0058f300f57d7b93c477a131a59b36c3",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "81a93b2fa39e104b865b2bc471c16008",
+            "order_purchase_timestamp": "2018-03-22 18:09:41"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "6bd248f93425ceeb625a8a97e2404112",
+            "category_pt": "papelaria",
+            "category_en": "stationery",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_048",
+      "order_id": "b8ed89bd3f1fe72244f0f616acdc7da1",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-11-26 09:30:30",
+      "order_approved_at": "2017-11-26 09:39:31",
+      "order_delivered_carrier_date": "2017-12-05 01:29:43",
+      "order_delivered_customer_date": "2017-12-26 17:42:14",
+      "order_estimated_delivery_date": "2017-12-19 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "3e5201fe0d1ba474d9b90152c83c706c",
+          "seller_id": "8160255418d5aaa7dbdc9f4c64ebda44",
+          "shipping_limit_date": "2017-11-30 09:39:31",
+          "price": "116.90",
+          "freight_value": "16.58"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "4f88323d03ffaf090b8fb0116b33c95e",
+          "seller_id": "8160255418d5aaa7dbdc9f4c64ebda44",
+          "shipping_limit_date": "2017-11-30 09:39:31",
+          "price": "116.90",
+          "freight_value": "16.58"
+        },
+        {
+          "order_item_id": "3",
+          "product_id": "592962829d5a715304344e656e39108a",
+          "seller_id": "8160255418d5aaa7dbdc9f4c64ebda44",
+          "shipping_limit_date": "2017-11-30 09:39:31",
+          "price": "116.90",
+          "freight_value": "16.58"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "8160255418d5aaa7dbdc9f4c64ebda44",
+          "item_count": 3,
+          "shipping_limit_dates": [
+            "2017-11-30 09:39:31",
+            "2017-11-30 09:39:31",
+            "2017-11-30 09:39:31"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "2",
+          "payment_value": "400.44"
+        }
+      ],
+      "computed": {
+        "item_count": 3,
+        "payment_count": 1,
+        "expected_total_brl": 400.44,
+        "payment_total_brl": 400.44,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": 185.7,
+        "delivered_late": true,
+        "any_seller_late": true,
+        "seller_handoff_analysis": [
+          {
+            "seller_id": "8160255418d5aaa7dbdc9f4c64ebda44",
+            "shipping_limit_date": "2017-11-30 09:39:31",
+            "handoff_variance_hours": 111.84,
+            "late_handoff": true
+          }
+        ]
+      },
+      "primary_issue": "late_delivery_seller",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": false,
+        "split_payment": false,
+        "repeat_customer": true,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": "0abee71cd257861a0944e2a81cea4a50",
+        "related_order_ids_sorted_desc": [
+          {
+            "order_id": "ed7cabc96de8c36774b894e98aa73dc2",
+            "order_purchase_timestamp": "2017-03-12 09:38:04"
+          }
+        ],
+        "related_count": 1,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "3e5201fe0d1ba474d9b90152c83c706c",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          },
+          {
+            "product_id": "4f88323d03ffaf090b8fb0116b33c95e",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          },
+          {
+            "product_id": "592962829d5a715304344e656e39108a",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_049",
+      "order_id": "7c29f6fa9efcbf410b4bbb9362b9f7c9",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-10-21 22:51:11",
+      "order_approved_at": "2017-10-22 18:35:04",
+      "order_delivered_carrier_date": "2017-10-23 13:54:14",
+      "order_delivered_customer_date": "2017-11-01 16:19:42",
+      "order_estimated_delivery_date": "2017-11-21 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "7cfb84c1323fb861a17478de42b1839f",
+          "seller_id": "41b39e28db005d9731d9d485a83b4c38",
+          "shipping_limit_date": "2017-10-26 18:35:04",
+          "price": "129.90",
+          "freight_value": "33.42"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "b09790edda54333116f9cf1decc580a1",
+          "seller_id": "d2374cbcbb3ca4ab1086534108cc3ab7",
+          "shipping_limit_date": "2017-10-26 18:35:04",
+          "price": "27.40",
+          "freight_value": "11.96"
+        },
+        {
+          "order_item_id": "3",
+          "product_id": "8b45810da2ef9860496d56f62435fc40",
+          "seller_id": "1900267e848ceeba8fa32d80c1a5f5a8",
+          "shipping_limit_date": "2017-10-26 18:35:04",
+          "price": "49.99",
+          "freight_value": "2.99"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "1900267e848ceeba8fa32d80c1a5f5a8",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2017-10-26 18:35:04"
+          ]
+        },
+        {
+          "seller_id": "41b39e28db005d9731d9d485a83b4c38",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2017-10-26 18:35:04"
+          ]
+        },
+        {
+          "seller_id": "d2374cbcbb3ca4ab1086534108cc3ab7",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2017-10-26 18:35:04"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "2",
+          "payment_type": "voucher",
+          "payment_installments": "1",
+          "payment_value": "234.10"
+        },
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "2",
+          "payment_value": "21.56"
+        }
+      ],
+      "computed": {
+        "item_count": 3,
+        "payment_count": 2,
+        "expected_total_brl": 255.66,
+        "payment_total_brl": 255.66,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -463.67,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_049",
+            "order_id": "7c29f6fa9efcbf410b4bbb9362b9f7c9",
+            "seller_id": "1900267e848ceeba8fa32d80c1a5f5a8",
+            "shipping_limit_date": "2017-10-26 18:35:04",
+            "carrier_handoff_date": "2017-10-23 13:54:14",
+            "handoff_variance_hours": -76.68,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_049",
+            "order_id": "7c29f6fa9efcbf410b4bbb9362b9f7c9",
+            "seller_id": "41b39e28db005d9731d9d485a83b4c38",
+            "shipping_limit_date": "2017-10-26 18:35:04",
+            "carrier_handoff_date": "2017-10-23 13:54:14",
+            "handoff_variance_hours": -76.68,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_049",
+            "order_id": "7c29f6fa9efcbf410b4bbb9362b9f7c9",
+            "seller_id": "d2374cbcbb3ca4ab1086534108cc3ab7",
+            "shipping_limit_date": "2017-10-26 18:35:04",
+            "carrier_handoff_date": "2017-10-23 13:54:14",
+            "handoff_variance_hours": -76.68,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "valid_split_payment",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": true,
+        "repeat_customer": false,
+        "multiple_categories": false
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "7cfb84c1323fb861a17478de42b1839f",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          },
+          {
+            "product_id": "b09790edda54333116f9cf1decc580a1",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          },
+          {
+            "product_id": "8b45810da2ef9860496d56f62435fc40",
+            "category_pt": "cama_mesa_banho",
+            "category_en": "bed_bath_table",
+            "found_in_products": true
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "EC_050",
+      "order_id": "370098d35ccd8a2af86b57c81ac7d24f",
+      "order_found": true,
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2018-08-19 22:59:47",
+      "order_approved_at": "2018-08-20 13:49:40",
+      "order_delivered_carrier_date": "2018-08-20 15:06:00",
+      "order_delivered_customer_date": "2018-08-23 18:29:19",
+      "order_estimated_delivery_date": "2018-09-11 00:00:00",
+      "item_breakdown": [
+        {
+          "order_item_id": "1",
+          "product_id": "2527d5ced6628c0e47d84293794bc208",
+          "seller_id": "55dedd83e501d8248880557d9073cbfd",
+          "shipping_limit_date": "2018-08-22 13:49:40",
+          "price": "89.90",
+          "freight_value": "15.84"
+        },
+        {
+          "order_item_id": "2",
+          "product_id": "02a0c276d5a252215b48269dea73a6e7",
+          "seller_id": "b90e891671cffd9557f33a97dc523645",
+          "shipping_limit_date": "2018-08-22 13:49:40",
+          "price": "120.00",
+          "freight_value": "15.83"
+        }
+      ],
+      "seller_breakdown": [
+        {
+          "seller_id": "55dedd83e501d8248880557d9073cbfd",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-08-22 13:49:40"
+          ]
+        },
+        {
+          "seller_id": "b90e891671cffd9557f33a97dc523645",
+          "item_count": 1,
+          "shipping_limit_dates": [
+            "2018-08-22 13:49:40"
+          ]
+        }
+      ],
+      "payment_breakdown": [
+        {
+          "payment_sequential": "1",
+          "payment_type": "credit_card",
+          "payment_installments": "2",
+          "payment_value": "241.57"
+        }
+      ],
+      "computed": {
+        "item_count": 2,
+        "payment_count": 1,
+        "expected_total_brl": 241.57,
+        "payment_total_brl": 241.57,
+        "difference_brl": 0.0,
+        "reconciled": true,
+        "delivery_variance_hours": -437.51,
+        "delivered_late": false,
+        "any_seller_late": false,
+        "seller_handoff_analysis": [
+          {
+            "case_id": "EC_050",
+            "order_id": "370098d35ccd8a2af86b57c81ac7d24f",
+            "seller_id": "55dedd83e501d8248880557d9073cbfd",
+            "shipping_limit_date": "2018-08-22 13:49:40",
+            "carrier_handoff_date": "2018-08-20 15:06:00",
+            "handoff_variance_hours": -46.73,
+            "late_handoff": false
+          },
+          {
+            "case_id": "EC_050",
+            "order_id": "370098d35ccd8a2af86b57c81ac7d24f",
+            "seller_id": "b90e891671cffd9557f33a97dc523645",
+            "shipping_limit_date": "2018-08-22 13:49:40",
+            "carrier_handoff_date": "2018-08-20 15:06:00",
+            "handoff_variance_hours": -46.73,
+            "late_handoff": false
+          }
+        ]
+      },
+      "primary_issue": "unsupported_late_claim",
+      "secondary_issues": {
+        "multi_item_order": true,
+        "multi_seller_order": true,
+        "split_payment": false,
+        "repeat_customer": false,
+        "multiple_categories": true
+      },
+      "customer_context": {
+        "customer_unique_id": null,
+        "related_order_ids_sorted_desc": [],
+        "related_count": 0,
+        "exceeds_max_5": false
+      },
+      "product_context": {
+        "items": [
+          {
+            "product_id": "2527d5ced6628c0e47d84293794bc208",
+            "category_pt": "beleza_saude",
+            "category_en": "health_beauty",
+            "found_in_products": true
+          },
+          {
+            "product_id": "02a0c276d5a252215b48269dea73a6e7",
+            "category_pt": "esporte_lazer",
+            "category_en": "sports_leisure",
+            "found_in_products": true
+          }
+        ]
+      }
+    }
+  ]
+}
