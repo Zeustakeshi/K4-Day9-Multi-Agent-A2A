@@ -5,7 +5,7 @@
 | Thông tin       | Nội dung                                                                |
 | --------------- | ------------------------------------------------------------------------ |
 | Họ và tên       | Phạm Minh Hiếu                                                          |
-| MSSV            | 6504550578                                                              |
+| MSSV            | 2A202601562                                                              |
 | Khóa/Lớp        | K4                                                                      |
 | Vai trò chính   | Data & LLM Infrastructure — Phased Fan-out/Fan-in Multi-Agent Pipeline  |
 | Ngày hoàn thành | 2026-08-05                                                              |
