@@ -6,7 +6,7 @@
 
 | Thông tin       | Nội dung     |
 | --------------- | ------------ |
-| Họ và tên       | [Họ và tên]  |
+| Họ và tên       |              |
 | MSSV            | [MSSV]       |
 | Khóa/Lớp        | [K4]         |
 | Vai trò chính   | [Vai trò]    |
