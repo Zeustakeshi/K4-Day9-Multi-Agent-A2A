@@ -1,5 +1,18 @@
 # K4 Day 09 - Multi-Agent E-commerce Dispute Resolution
 
+## Chạy bản multi-agent local
+
+Source được tách theo domain trong `agents/`: coordinator, customer, order/product, payment, delivery, policy và verifier. Model mặc định là `Qwen/Qwen2.5-1.5B-Instruct` (1.54B parameters), chạy qua Transformers/PyTorch local. LLM được dùng thật cho intent và narration; mọi phép tính tiền, thời gian, policy và evidence do code deterministic kiểm chứng.
+
+```powershell
+pip install -r requirements.txt
+huggingface-cli download Qwen/Qwen2.5-1.5B-Instruct
+python run_all.py
+python run_all.py --case EC_004
+```
+
+Lệnh `python run_all.py` là lệnh chạy LLM thật và tạo 50 file trong `output/`. `--no-llm` chỉ dành cho kiểm tra CI deterministic, không phải chế độ chạy nộp bài.
+
 ## 1. Bài toán
 
 Xây dựng một hệ thống multi-agent để điều tra 50 yêu cầu hỗ trợ của khách hàng trên dữ liệu Olist. Với mỗi case, hệ thống phải đối chiếu nhiều nguồn dữ liệu, xác định vấn đề chính và vấn đề phụ, bên chịu trách nhiệm, bằng chứng, khoản hoàn đề xuất và các hành động xử lý.
