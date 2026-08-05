@@ -11,8 +11,12 @@ class LocalLLM:
             from transformers import AutoModelForCausalLM, AutoTokenizer, pipeline
         except ImportError as exc:
             raise RuntimeError("Chưa cài transformers/torch. Hãy chạy pip install -r requirements.txt.") from exc
-        self.tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
-        model = AutoModelForCausalLM.from_pretrained(MODEL_NAME)
+        # Resolve the cached snapshot to a filesystem path first. Passing a local
+        # path avoids Transformers' optional online model metadata lookup.
+        from huggingface_hub import snapshot_download
+        model_path = snapshot_download(MODEL_NAME, local_files_only=True)
+        self.tokenizer = AutoTokenizer.from_pretrained(model_path, local_files_only=True)
+        model = AutoModelForCausalLM.from_pretrained(model_path, local_files_only=True)
         self.generator = pipeline("text-generation", model=model, tokenizer=self.tokenizer, device=-1)
 
     def generate(self, instruction, max_new_tokens=120):

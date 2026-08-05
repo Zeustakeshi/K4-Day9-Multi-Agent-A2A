@@ -1,8 +1,8 @@
 {
-  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model": null,
   "parameters": "1.54B",
   "framework": "transformers + PyTorch",
   "runtime": "local CPU",
   "policy_version": "EC_POLICY_V2",
-  "llm_enabled": true
+  "llm_enabled": false
 }

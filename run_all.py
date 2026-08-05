@@ -1,5 +1,6 @@
 import argparse
 import json
+import re
 import time
 from pathlib import Path
 
@@ -26,16 +27,31 @@ def main():
     parser.add_argument("--case", help="Chỉ chạy một case, ví dụ EC_004")
     parser.add_argument("--no-llm", action="store_true", help="Tắt inference; chỉ dùng cho kiểm thử deterministic")
     args = parser.parse_args()
-    llm = None if args.no_llm else LocalLLM()
     store = DataStore()
     LOG_DIR.mkdir(exist_ok=True); OUTPUT_DIR.mkdir(exist_ok=True)
     trace_path = LOG_DIR / "trace.jsonl"
     with trace_path.open("w", encoding="utf-8") as trace:
+        llm = None
         write_event(trace, "run_start", model=MODEL_NAME, parameters=MODEL_PARAMETERS, runtime="local", policy=POLICY_VERSION, llm_enabled=not args.no_llm)
+        if not args.no_llm:
+            try:
+                llm = LocalLLM()
+            except Exception as exc:
+                write_event(trace, "llm_error", error=str(exc))
+                raise RuntimeError(
+                    "Không tải được model local. Hãy chạy: "
+                    "huggingface-cli download Qwen/Qwen2.5-1.5B-Instruct"
+                ) from exc
         coordinator = CoordinatorAgent(store, llm or DeterministicNarrator(), CustomerAgent(store), OrderProductAgent(store), PaymentAgent(store), DeliveryAgent(), ProductAgent(store), PolicyAgent(), VerifierAgent(store), trace)
         paths = sorted(INPUT_DIR.glob("EC_*.json"))
         if args.case:
-            paths = [INPUT_DIR / f"{args.case}.json"]
+            case_name = args.case.upper()
+            match = re.fullmatch(r"EC_?(\d{1,3})", case_name)
+            if not match:
+                raise ValueError("Case phải có dạng EC4 hoặc EC_004")
+            paths = [INPUT_DIR / f"EC_{int(match.group(1)):03d}.json"]
+            if not paths[0].exists():
+                raise FileNotFoundError(f"Không tìm thấy input: {paths[0]}")
         for path in paths:
             case = json.loads(path.read_text(encoding="utf-8"))
             write_event(trace, "case_start", case_id=case["case_id"])
