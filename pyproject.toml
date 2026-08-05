@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ecommerce-a2a"
+version = "0.1.0"
+description = "Fixed-flow multi-agent investigation pipeline for Olist disputes"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "openai>=1.68,<3",
+  "pandas>=2.2,<3",
+  "pydantic>=2.10,<3",
+  "python-dotenv>=1.0,<2",
+  "tenacity>=9.0,<10",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<9",
+  "pytest-socket>=0.7,<1",
+]
+
+[project.scripts]
+ecommerce-a2a = "ecommerce_a2a.cli:main"
+ecommerce-a2a-validate = "ecommerce_a2a.validate_cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ecommerce_a2a"]
+
+[tool.pytest.ini_options]
+addopts = "-q -p no:cacheprovider --disable-socket"
+testpaths = ["tests"]
+

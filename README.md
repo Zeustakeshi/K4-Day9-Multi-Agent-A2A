@@ -270,3 +270,61 @@ Trong repo phải có thêm:
 2. Khi nộp bài, chỉ nén folder `output/` thành file zip; không đưa source code, `.env` hoặc các file audit vào zip này.
 3. Luôn commit toàn bộ source code lên repo trước khi nộp file output zip để chấm điểm.
 4. API key và secret phải đặt trong file `.env` và không được commit. Tên model sử dụng phải được khai báo rõ trong source code, đồng thời ghi lại trong `metadata.json` (Tức là model name không ghi vào .env, cho vào code để chấm)
+
+## 10. Cài đặt và chạy implementation này
+
+Implementation dùng OpenRouter với model `openrouter/free` (8B). Tất cả case chạy
+qua fixed flow 8 lượt agent logic, tương đương tối thiểu 400 completion request cho
+một batch 50 case. Retry do lỗi transport hoặc JSON/schema có thể làm số HTTP request
+thực tế cao hơn; nên đặt spending limit phù hợp trên OpenRouter trước khi chạy.
+
+### Cài môi trường
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -e ".[dev]"
+```
+
+File `.env` đã có sẵn dưới dạng local-only và bị Git ignore. Hãy revoke key từng bị
+chia sẻ, tạo key mới rồi tự điền vào file này:
+
+```dotenv
+OPENROUTER_API_KEY=<new_key>
+```
+
+Không thêm model name hoặc cấu hình model vào `.env`; chúng đã được khai báo tại
+`src/ecommerce_a2a/config.py` và `logging/metadata.json`.
+
+### Kiểm thử offline
+
+```powershell
+python -m pytest
+```
+
+Test bị chặn network và không gọi OpenRouter, không ghi `output/`, không thay đổi
+`logging/trace.jsonl`.
+
+### Sinh kết quả
+
+```powershell
+ecommerce-a2a
+```
+
+Batch mới được ghi trong `.run_artifacts/` bị Git ignore. Chương trình chỉ thay thế
+`output/` và trace hiện hành sau khi đủ 50 file đã qua schema/filename validation; lỗi
+API giữa chừng không xóa bộ kết quả tốt trước đó. Chỉ sau khi command trên hoàn tất,
+chạy kiểm tra offline:
+
+```powershell
+ecommerce-a2a-validate
+```
+
+Sau khi validate thành công, nén đúng 50 JSON để nộp:
+
+```powershell
+Compress-Archive -Path output\EC_*.json -DestinationPath output_submission.zip -Force
+```
+
+Không chạy file source trực tiếp bằng `python src/...`; dùng hai console command trên
+để package import và project root luôn chính xác.

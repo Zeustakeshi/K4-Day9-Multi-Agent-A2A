@@ -1,0 +1,79 @@
+{
+  "project": "K4-Day9-Multi-Agent-A2A",
+  "policy_version": "EC_POLICY_V2",
+  "expected_case_count": 50,
+  "provider": {
+    "name": "OpenRouter",
+    "base_url": "https://openrouter.ai/api/v1",
+    "runtime": "cloud_api"
+  },
+  "model": {
+    "name": "openrouter/free",
+    "parameter_size": "8B",
+    "maximum_allowed": "10B"
+  },
+  "agents": [
+    {
+      "name": "coordinator",
+      "calls_per_case": 2,
+      "roles": [
+        "planning",
+        "synthesis"
+      ]
+    },
+    {
+      "name": "customer_agent",
+      "calls_per_case": 1
+    },
+    {
+      "name": "order_product_agent",
+      "calls_per_case": 1
+    },
+    {
+      "name": "payment_agent",
+      "calls_per_case": 1
+    },
+    {
+      "name": "delivery_agent",
+      "calls_per_case": 1
+    },
+    {
+      "name": "policy_agent",
+      "calls_per_case": 1
+    },
+    {
+      "name": "verifier_agent",
+      "calls_per_case": 1
+    }
+  ],
+  "logical_calls_per_case": 4,
+  "minimum_completion_requests_per_batch": 200,
+  "framework": [
+    "OpenAI Python SDK",
+    "Pydantic v2 JSON Schema",
+    "pandas",
+    "Tenacity",
+    "custom fixed-flow A2A orchestration"
+  ],
+  "generation": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "max_completion_tokens": 8192,
+    "transport_retries": 2,
+    "structured_validation_attempts": 2,
+    "structured_output": true,
+    "reasoning_enabled": true,
+    "reasoning_excluded_from_response": true
+  },
+  "trace": {
+    "path": "logging/trace.jsonl",
+    "mode": "stage_then_replace_after_valid_batch",
+    "chain_of_thought_logged": false
+  },
+  "last_run": {
+    "run_id": "7e1de3862cee4723accefe4f66ca6483",
+    "completed_at_utc": "2026-08-05T13:20:29.241911+00:00",
+    "completed_cases": 50,
+    "trace_file": "logging/trace.jsonl"
+  }
+}
