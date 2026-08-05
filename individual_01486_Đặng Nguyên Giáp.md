@@ -4,9 +4,9 @@
 
 | Thông tin | Nội dung |
 | --- | --- |
-| Họ và tên | Dang Giap |
-| MSSV | [MSSV] |
-| Khóa/Lớp | [Khóa/Lớp] |
+| Họ và tên | Đặng Nguyên Giáp |
+| MSSV | 2A202601486 |
+| Khóa/Lớp | K4 |
 | Vai trò chính | Full pipeline owner (solo, nhánh `giáp`) - tự xây dựng toàn bộ 6 agent, rule engine deterministic, LLM client dùng chung và Verifier trước khi ghi output |
 | Ngày hoàn thành | 2026-08-05 |
 
