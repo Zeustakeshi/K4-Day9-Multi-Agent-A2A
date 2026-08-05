@@ -1,131 +1,136 @@
-# Kiến trúc hệ thống
+# Kiến trúc hiện tại của dự án
 
 ## 1. Tổng quan
 
-Hệ thống xử lý tuần tự 50 case bằng fixed-flow multi-agent. Mọi case đều đi qua đúng
-8 lượt agent logic; không có conditional routing. Retry ở transport hoặc structured
-validation có thể tạo thêm HTTP request mà không thay đổi luồng agent.
+Repo hiện tại triển khai một pipeline fixed-flow, không có routing điều kiện. Điểm vào chính của quá trình là [run_all.py](run_all.py), nó đọc toàn bộ file JSON trong [input](input), tạo một `CoordinatorAgent`, rồi xử lý từng case theo cùng một thứ tự cố định.
+
+Về mặt kiến trúc, hệ thống hiện tại chia thành ba tầng rõ ràng:
+
+1. Tầng orchestration
+   - [run_all.py](run_all.py) điều khiển toàn bộ batch 50 case.
+   - [agents/coordinator_agent.py](agents/coordinator_agent.py) là điểm nối trung tâm cho một case.
+
+2. Tầng domain agents
+   - [agents/customer_agent.py](agents/customer_agent.py): xác định `customer_unique_id` và các order liên quan.
+   - [agents/order_product_agent.py](agents/order_product_agent.py): xác định order status, item, seller, product và category.
+   - [agents/delivery_agent.py](agents/delivery_agent.py): tính delivery variance và late handoff seller.
+   - [agents/payment_agent.py](agents/payment_agent.py): đối soát payment với item + freight.
+   - [agents/policy_agent.py](agents/policy_agent.py): áp dụng policy `EC_POLICY_V2` lên facts đã thu thập.
+   - [agents/verifier_agent.py](agents/verifier_agent.py): kiểm tra schema, evidence, refund và các giới hạn output trước khi ghi file.
+
+3. Tầng dữ liệu và shared utilities
+   - [services](services): repository và logic đọc dữ liệu từ Olist CSV, tính toán số liệu, viết output.
+   - [shared](shared): schemas, evidence parser, constants và trace logger.
+   - [src/ecommerce_a2a](src/ecommerce_a2a): package theo kiểu pipeline chuẩn hóa dùng Pydantic/structured output; đây là một implementation thứ hai trong repo, nhưng entrypoint đang dùng bởi repo này là [run_all.py](run_all.py) và `agents/*`.
+
+## 2. Luồng xử lý thực tế của một case
 
 ```mermaid
-flowchart TD
-    CSV[("6 Olist CSV liên quan")] --> FB["Data layer / Fact Builder"]
-    IN["input/EC_xxx.json"] --> FB
+flowchart LR
+    A[input/EC_xxx.json] --> B[run_all.py]
+    B --> C[CoordinatorAgent.handle_case]
+    C --> D[CustomerAgent]
+    D --> E[OrderProductAgent]
+    E --> F[DeliveryAgent]
+    F --> G[PaymentAgent]
+    G --> H[PolicyAgent]
+    H --> I[VerifierAgent]
+    I --> J[write_case_output -> output/EC_xxx.json]
 
-    FB --> C1["1. Coordinator Agent<br/>Lập kế hoạch"]
-    C1 --> CUS["2. Customer Agent"]
-    CUS --> OP["3. Order & Product Agent"]
-    OP --> PAY["4. Payment Agent"]
-    PAY --> DEL["5. Delivery Agent"]
-    DEL --> POL["6. Policy Agent"]
-    POL --> C2["7. Coordinator Agent<br/>Tổng hợp bản nháp"]
-    C2 --> VER["8. Verifier Agent<br/>Kiểm tra và hiệu chỉnh"]
-    VER --> VAL["Pydantic validation"]
-    VAL --> OUT["output/EC_xxx.json"]
-
-    C1 -. handoff .-> TRACE[("logging/trace.jsonl")]
-    CUS -. handoff .-> TRACE
-    OP -. handoff .-> TRACE
-    PAY -. handoff .-> TRACE
-    DEL -. handoff .-> TRACE
-    POL -. handoff .-> TRACE
-    C2 -. handoff .-> TRACE
-    VER -. handoff .-> TRACE
+    C -. trace .-> K[TraceLogger / trace.jsonl]
+    D -. trace .-> K
+    E -. trace .-> K
+    F -. trace .-> K
+    G -. trace .-> K
+    H -. trace .-> K
+    I -. trace .-> K
 ```
 
-Model dùng chung cho tất cả agent:
+Lưu ý quan trọng:
 
-- Provider: OpenRouter.
-- Base URL: `https://openrouter.ai/api/v1`.
-- Model: `openrouter/free`.
-- Parameter size: 8.2B, đáp ứng giới hạn tối đa 10B.
-- Runtime: cloud API.
-- Output contract: Pydantic v2 và JSON Schema strict.
+- Không có “8 lượt LLM hoàn toàn độc lập” như mô tả cũ.
+- Trong implementation hiện hành, phần lớn facts được suy ra bằng code deterministic từ CSV + repository.
+- `CoordinatorAgent` có thể gọi một local LLM tùy chọn để phân loại intent của customer message, nhưng thành phần này không thay thế các agent nghiệp vụ và không quyết định số liệu cuối cùng.
 
-Mỗi agent là một lượt gọi LLM độc lập, có system prompt, dữ liệu được phép truy cập,
-schema đầu ra và trace riêng. OpenRouter được yêu cầu chỉ chọn endpoint hỗ trợ toàn bộ
-tham số; reasoning nội bộ được bật cho model nhưng bị loại khỏi response và trace.
+## 3. Mô hình AI và runtime hiện tại
 
-## 2. Data layer
+Theo code hiện tại, cấu hình model thực tế của pipeline root là:
 
-Data layer đọc sáu bảng cần thiết: orders, customers, order items, order payments,
-products và sellers. Ba bảng reviews, geolocation và category translation không tạo
-thêm bằng chứng cần thiết cho output nên không tham gia join. Category giữ nguyên tên
-tiếng Bồ Đào Nha trong `olist_products_dataset.csv`.
+- Model: `Qwen/Qwen2.5-1.5B-Instruct`
+- Parameter size: 1.54B
+- Framework: `transformers`
+- Runtime: local inference
 
-Data layer chỉ làm các thao tác kiểm chứng được:
+File cấu hình quan trọng:
 
-- join bằng khóa Olist, lọc theo claimed order và giữ thứ tự dòng nguồn;
-- xác định lịch sử qua `customer_unique_id`;
-- tính tổng item, freight, payment và difference;
-- trừ timestamp để tạo delivery/handoff variance;
-- chuẩn hóa `NaN` thành `null` và dựng catalog ID có thật.
+- [shared/constants.py](shared/constants.py): định nghĩa chuẩn model, policy, giới hạn output.
+- [services/model_client.py](services/model_client.py): lazy local model client để sinh intent hoặc mô tả ngắn trong trace.
 
-Data layer không chọn issue, responsible party, refund hoặc action. Những quyết định
-nghiệp vụ này nằm ở prompt và do LLM suy luận.
+Mặt khác, trong [src/ecommerce_a2a/config.py](src/ecommerce_a2a/config.py) vẫn có một cấu hình OpenRouter dùng cho package `src/ecommerce_a2a/`. Đây là phần reference implementation, không phải path chạy mặc định của `run_all.py`.
 
-## 3. Vai trò và quyền truy cập
+## 4. Tầng dữ liệu
 
-| Thành phần | Trách nhiệm | Quyền truy cập |
-|---|---|---|
-| Coordinator — planning | Lập assignment cố định cho bốn domain | Input và fact inventory; không đọc CSV trực tiếp |
-| Customer Agent | Identity, lịch sử order, repeat customer | Customer và related-order facts |
-| Order & Product Agent | Order, item, seller, product, category | Order và order-product facts |
-| Payment Agent | Đối soát payment với item + freight | Payment facts, order-product totals và prior handoff |
-| Delivery Agent | Phân tích delivery và seller handoff variance | Timestamp, shipping-limit facts và payment handoff |
-| Policy Agent | Áp dụng `EC_POLICY_V2` theo priority | Bốn domain findings, facts và evidence catalog |
-| Coordinator — synthesis | Ghép structured handoff thành `CaseOutput` | Toàn bộ findings; không tạo facts mới |
-| Verifier Agent | Đối chiếu schema, policy, ID, tiền, null và ordering | Immutable facts, findings, decision và draft |
-| Output writer | Ghi JSON đã được Pydantic validate | Chỉ nhận `verified_output`; không quyết định nghiệp vụ |
+Tầng dữ liệu đọc các bảng Olist quan trọng thông qua các repository trong [services](services):
 
-Verifier luôn trả một `verified_output` đầy đủ, kể cả khi draft không cần sửa. Pipeline
-vì thế không cần rẽ nhánh giữa “ghi ngay” và “sửa rồi ghi”.
+- `customer_repository.py`: customer và lịch sử `customer_unique_id`
+- `order_repository.py`: order metadata, timestamps, order status
+- `item_repository.py`: order items, seller, shipping limit
+- `product_repository.py`: product/category mapping
+- `payment_repository.py`: payment rows và tổng payment
+- `delivery_analysis.py`: tính `delivery_variance_hours` và `seller_handoff_analysis`
 
-## 4. Handoff và structured output
+Các bước tính toán chủ yếu là deterministic:
 
-Tám lượt gọi lần lượt trả:
+- join order -> customer
+- join order -> items -> products/sellers
+- join order -> payment rows
+- tổng `item_total_brl`, `freight_total_brl`, `payment_total_brl`
+- tính `difference_brl`
+- tính `delivery_variance_hours`
+- xác định `late_handoff_seller_ids`
+- chuẩn hóa dữ liệu và kiểm tra lại bằng verifier
 
-1. `InvestigationPlan`
-2. `CustomerFinding`
-3. `OrderProductFinding`
-4. `PaymentFinding`
-5. `DeliveryFinding`
-6. `PolicyDecision`
-7. `CaseOutput`
-8. `VerificationResult`, gồm audit issues, corrections và `verified_output`
+## 5. Vai trò từng agent hiện tại
 
-Schema dùng enum cho taxonomy, root cause, party type, action và case status, đồng
-thời ép giới hạn mảng theo README. Mọi field đều bắt buộc; dữ liệu thiếu hợp lệ được
-biểu diễn bằng `null` hoặc mảng rỗng.
+| Agent             | Chức năng                                                           | Truy cập dữ liệu                                               |
+| ----------------- | ------------------------------------------------------------------- | -------------------------------------------------------------- |
+| CoordinatorAgent  | Điều phối toàn bộ pipeline một case và tổng hợp output cuối cùng    | Input case + kết quả từ các agent con                          |
+| CustomerAgent     | Tạo identity khách hàng và danh sách order liên quan                | `customers.csv`, `orders.csv`                                  |
+| OrderProductAgent | Xác định trạng thái order, item, seller, product, category          | `orders.csv`, `order_items.csv`, `products.csv`, `sellers.csv` |
+| DeliveryAgent     | Đánh giá trễ giao và handoff seller                                 | `orders.csv`, `order_items.csv`                                |
+| PaymentAgent      | Đối soát payment với tổng item + freight                            | `order_payments.csv`                                           |
+| PolicyAgent       | Áp dụng `EC_POLICY_V2` để chọn primary issue, refund và action      | Facts đã được normalize từ các agent trước                     |
+| VerifierAgent     | Kiểm tra schema, evidence ID, refund, giới hạn array và consistency | Output draft + repository dữ liệu                              |
 
-## 5. Không sử dụng nhánh điều kiện
+## 6. Mối quan hệ handoff
 
-Code nhóm viết trong `src/` và `tests/` không dùng `if`, `elif`, `else`, toán tử ba
-ngôi, `match/case`, conditional comprehension hoặc conditional routing. Mọi case chạy
-qua cùng fixed flow. Join, group, sum, phép trừ timestamp và chuẩn hóa null sử dụng
-thao tác vector hóa. Pydantic chỉ kiểm tra shape/type/range/pattern, không thay thế
-quyết định nghiệp vụ của LLM. AST test bảo vệ ràng buộc này.
+Một case chạy trong pipeline theo thứ tự sau:
 
-## 6. Trace và audit
+1. `CoordinatorAgent` đọc `claimed_order_id`
+2. `CustomerAgent` trả về `customer_unique_id` và các order liên quan
+3. `OrderProductAgent` trả về `order_status`, item, seller, product/category context
+4. `DeliveryAgent` trả về các timestamp và variance
+5. `PaymentAgent` trả về `payment_total_brl`, `payment_ids`, `reconciled`
+6. `PolicyAgent` quyết định primary issue, secondary issues, root cause và action
+7. `VerifierAgent` đánh giá output draft, nếu vi phạm thì reject và chặn ghi file
 
-Trace batch mới được tạo rỗng trong thư mục staging. Chỉ sau khi đủ 50 output đã
-validate, nó mới thay thế `logging/trace.jsonl`, vì vậy lỗi giữa batch không phá trace
-thành công trước đó. Các event chính: `run_started`, `case_started`,
-`agent_started`, `agent_completed`, `handoff`, `agent_failed`, `case_completed` và
-`run_completed`.
+Không có nhánh điều kiện trong luồng xử lý chính. Mỗi case đi qua cùng một đường cố định.
 
-Mọi event có `run_id`, sequence, UTC timestamp, case và event type. Event completion
-thêm model, OpenRouter request ID, duration, token usage, structured artifact và
-SHA-256; event handoff ghi sender, recipient, artifact type và hash. Audit text bị giới
-hạn độ dài, và trace có lớp redaction cho key/header/secret. Trace không ghi
-chain-of-thought, `.env`, raw prompt hoặc raw HTTP client.
+## 7. Trace và output
 
-## 7. Bảo mật
+- [run_all.py](run_all.py) dùng [`TraceLogger`](shared/trace.py) để thực hiện logging theo JSONL.
+- `trace.jsonl` ở root repo chứa snapshot của chạy mới nhất, được viết theo mode overwrite, không append.
+- Output cuối cùng được viết bởi [services/output_writer.py](services/output_writer.py) dưới [output](output) với tên `EC_xxx.json` tương ứng.
+- [shared/schemas.py](shared/schemas.py) là nơi định nghĩa schema output chính.
 
-- `.env` chỉ chứa `OPENROUTER_API_KEY` và bị Git ignore.
-- `.env.example` được commit với giá trị rỗng.
-- Model name, parameter size, provider và base URL nằm trong source/metadata, không
-  nằm trong `.env`.
-- Key từng xuất hiện trong chat/log phải được revoke và thay bằng key mới trước khi
-  chạy.
-- ZIP chấm điểm chỉ chứa đúng 50 JSON trong `output/`; không chứa source, `.env`, trace
-  hoặc metadata.
+## 8. Kết luận kiến trúc
+
+Kiến trúc hiện tại của repo là một pipeline “fixed-flow multi-agent” kiểu rule-driven:
+
+- `CoordinatorAgent` làm orchestrator.
+- Các agent nghiệp vụ đọc dữ liệu từ repositories và trả về structured facts.
+- `PolicyAgent` quyết định issue và refund theo `EC_POLICY_V2`.
+- `VerifierAgent` là layer kiểm tra cuối cùng trước khi ghi JSON.
+- LLM hiện chỉ là một công cụ bổ trợ, không phải trung tâm của toàn bộ quyết định.
+
+Điều này khác với tài liệu cũ mô tả một pipeline “8 agent LLM” hoàn toàn; nội dung trên đây đã được cập nhật để phản ánh implementation thực tế của repo hiện hành.
